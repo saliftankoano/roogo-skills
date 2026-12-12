@@ -16,7 +16,7 @@ description: >-
 
 # Shorts éducatifs (série Rasmané)
 
-Everything lives in the vault folder `/Users/salif/Desktop/Kazedra/Roogo/knowledge/roogo/Videos/Shorts éducatifs/` (the source of truth). Read, in this order:
+Everything lives in the Roogo business vault folder `Videos/Shorts éducatifs/` (the source of truth). Read, in this order:
 
 1. `Series bible.md`: look, cast, voices, the 7-beat shape, how to make an episode.
 2. `series.json`: machine-readable style blocks, voices, video and end-card settings.

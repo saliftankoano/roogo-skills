@@ -1,0 +1,4 @@
+interface:
+  display_name: "Publicités Meta Roogo"
+  short_description: "Plan, build and follow Roogo's WhatsApp ads on Meta"
+  default_prompt: "Use $pubs-meta to build the Meta ads for listing VEN-xxx as drafts in Ads Manager, all in French, ready for Salif to publish."

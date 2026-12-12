@@ -4,6 +4,16 @@ Why we made non-obvious choices. See [SYSTEM.md](SYSTEM.md) for mechanisms,
 [DOMAIN.md](DOMAIN.md) for terminology, [CHANGELOG.md](CHANGELOG.md) for shipped
 changes, and [ROADMAP.md](ROADMAP.md) for unfinished commitments.
 
+### Every Roogo-made Claude skill moves into roogo-skills — 2026-12-12
+
+**Decision:** Publish `video-study`, `social-carousels`, `chansons-roogo`, `pubs-meta`, `saucy-artifacts` and `roogo-mobile` here, so Claude and Codex both install them from one place. Each gets a human guide and `agents/openai.yaml`; absolute vault paths, ad account IDs, private artifact links and personal account names are replaced by pointers to the private vault. The retention skills (PR #14) and `fal-roogo` (PR #18) stay in their own PRs. `cardboard` was removed instead of migrated.
+
+**Why:** These skills lived only in `~/.claude/skills`, so Codex sessions could not use them and they had no review or history. Salif asked on 2026-12-12 for all of them to be added. `chansons-roogo` had carried a "not until final" note; Salif's request lifts it.
+
+**Ruled out / alternatives:** Copying third-party skills (HyperFrames family, `general-video`, `motion-graphics`, `reverse-any-video`, `style-sampling`, `media-use`, `mobile-recorder`, the mobile device set, `wonda-cli`) and `elite-ui-design` (an org-synced plugin): they are installed from their makers and are not ours to republish.
+
+**Status:** Settled.
+
 ### Educational shorts skill points at the vault, not a copy — 2026-11-26
 
 **Decision:** Publish `shorts-educatifs` in `skills/shorts-educatifs/` as a short workflow that reads the series bible, `series.json`, the episode checklist and the hashtag rules from Roogo's private knowledge vault, and drives a `studio.py` toolkit that lives beside them. The skill carries no keys, scripts or series assets.

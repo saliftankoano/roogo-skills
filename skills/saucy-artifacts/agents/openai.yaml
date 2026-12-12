@@ -1,0 +1,4 @@
+interface:
+  display_name: "Saucy artifacts"
+  short_description: "Short, visual, animated pages with a look per subject"
+  default_prompt: "Use $saucy-artifacts to turn this into a short visual page: the answer on the first screen, a signature visual for the subject and smooth motion."

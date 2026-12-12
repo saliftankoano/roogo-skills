@@ -1,0 +1,4 @@
+interface:
+  display_name: "Social carousels"
+  short_description: "Turn a topic into a Roogo carousel people save"
+  default_prompt: "Use $social-carousels to make an Instagram carousel about this topic."

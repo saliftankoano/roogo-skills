@@ -60,6 +60,32 @@ buyer demand calling owners in is `appel-proprietaires`; a feature or benefit wi
 photography to build from is `video-avantage`; an existing celebration graphic to
 animate is `milestone`; a live listing with only photos is `visite-pov`; a sales pitch that persuades on the website and social is `vsl`; a training video for Roogo staff is `formation-equipe`.
 
+Upstream of the video formats:
+
+- [Video study — human guide](skills/video-study/README.md) — a video someone
+  else made, measured frame by frame and in sound, broken into ten layers we
+  keep, adapt or drop, filtered through a style profile that learns from every
+  verdict.
+- [Chansons Roogo — human guide](skills/chansons-roogo/README.md) — Suno songs
+  and instrumentals for Roogo videos and events, written in a chosen artist mode.
+
+## Social and ads
+
+- [Social carousels — human guide](skills/social-carousels/README.md) —
+  educational Instagram and Facebook carousels of 7 to 10 slides people save,
+  rendered from one `carrousel.json`, with the French caption.
+- [Publicités Meta — human guide](skills/pubs-meta/README.md) — paid Meta ads
+  for one listing: strategy, French copy, posters and carousels from real
+  photos, and the Ads Manager build left as drafts for the owner to publish.
+
+## Design and product
+
+- [Saucy artifacts — human guide](skills/saucy-artifacts/README.md) — taste
+  for agent-made HTML pages: short, visual first, smooth motion, and a look
+  invented for each subject.
+- [Roogo mobile — human guide](skills/roogo-mobile/README.md) — selectors and
+  quirks for automating the Roogo mobile app during development.
+
 ## Working habits
 
 - [Logbook — human guide](skills/logbook/README.md) — the agent keeps each
