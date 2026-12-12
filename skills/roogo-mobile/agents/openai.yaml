@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roogo mobile"
+  short_description: "Selectors and quirks for automating the Roogo app"
+  default_prompt: "Use $roogo-mobile before tapping through the Roogo app in the simulator, so known overlays and slow inputs don't break the run."

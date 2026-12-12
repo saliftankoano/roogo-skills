@@ -1,0 +1,281 @@
+{
+ "_note": "Exemple réel : sprint de ventes d'octobre 2026 (Balkuy, Zagtouli, Nagrin). Copier ce fichier, remplacer les biens, garder la forme.",
+ "campagne": "Vente · Sprint Oct 2026 · WhatsApp",
+ "mois": "Oct 2026",
+ "contact": {
+  "whatsapp": "67 00 61 16",
+  "appel": "53 11 11 19"
+ },
+ "accueil": "👋 Bonjour et merci de contacter Roogo.\n\nPour vous répondre vite, dites-nous :\n1. Votre budget (paiement au comptant).\n2. Quand souhaitez-vous visiter ?\n\nUn conseiller vous répond rapidement. Toutes nos annonces sur roogobf.com",
+ "biens": [
+  {
+   "code": "VEN-023",
+   "slug": "balkuy",
+   "type": "vente",
+   "nom_dossier": "Villa 2 chambres à vendre à Balkuy, 35 millions",
+   "titre": "À VENDRE À BALKUY",
+   "sous_titre": "Villa 2 chambres clé en main",
+   "faits": "2 chambres  ·  2 douches internes  ·  Parking  ·  150 m²",
+   "prix": "35 000 000",
+   "prix_ferme": false,
+   "lieu": "Près de Ouaga 2000, à 500 m du goudron (RN5)",
+   "confiance": "Document fourni par le vendeur  ·  Signature chez le notaire",
+   "etiquette": "35 millions FCFA",
+   "invite": "Glissez pour visiter",
+   "recap": "Villa 2 chambres à Balkuy  ·  35 000 000 FCFA",
+   "photo_principale": {
+    "chemin": "photos/balkuy/b5.jpg",
+    "fy": 0.55
+   },
+   "vignettes": [
+    "photos/balkuy/b3.jpg",
+    "photos/balkuy/b1.jpg"
+   ],
+   "cartes": [
+    {
+     "photo": "photos/balkuy/b4.jpg",
+     "fx": 0.5,
+     "fy": 0.6,
+     "titre": "Grand salon lumineux"
+    },
+    {
+     "photo": "photos/balkuy/b3.jpg",
+     "fx": 0.55,
+     "fy": 0.5,
+     "titre": "Cuisine intérieure"
+    },
+    {
+     "photo": "photos/balkuy/b1.jpg",
+     "fx": 0.45,
+     "fy": 0.55,
+     "titre": "Chambre"
+    },
+    {
+     "photo": "photos/balkuy/b8.jpg",
+     "fx": 0.5,
+     "fy": 0.45,
+     "titre": "Salle d'eau avec chauffe-eau"
+    },
+    {
+     "photo": "photos/balkuy/b2.jpg",
+     "fx": 0.5,
+     "fy": 0.55,
+     "titre": "Cour intérieure pavée"
+    }
+   ],
+   "textes": {
+    "principaux": [
+     {
+      "id": "B1",
+      "angle": "Balkuy, acheteurs de Ouaga",
+      "texte": "🏡 Villa 2 chambres clé en main à Balkuy, près de Ouaga 2000.\n\nGrand salon lumineux, cuisine intérieure, 2 douches internes et une douche externe pour les visiteurs, parking. 150 m², à 500 m du goudron et proche de la RN5, dans un quartier résidentiel calme.\n\nPrix : 35 000 000 FCFA. Document fourni par le vendeur, signature chez le notaire avec Roogo.\n\nPrête à habiter dès la signature : écrivez-nous sur WhatsApp.\n\n📲 WhatsApp : +226 67 00 61 16\n📞 Appel : +226 53 11 11 19\nroogobf.com\n\n#Roogo #Balkuy #Ouagadougou #VillaAVendre #ImmobilierBurkina"
+     }
+    ],
+    "titres_cartes": [
+     "Villa clé en main, 35 millions",
+     "Grand salon lumineux",
+     "Cuisine intérieure",
+     "Chambre",
+     "Salle d'eau avec chauffe-eau",
+     "Cour intérieure pavée",
+     "Prête à habiter, près de Ouaga 2000"
+    ],
+    "description": "Balkuy, près de Ouaga 2000",
+    "titre_image": "Villa clé en main à Balkuy, 35 millions",
+    "pre_rempli": "Bonjour, la villa de Balkuy à 35 millions m'intéresse. Quand puis-je visiter ?"
+   },
+   "titre_contact": "Villa clé en main à Balkuy"
+  },
+  {
+   "code": "VEN-003",
+   "slug": "zagtouli",
+   "type": "vente",
+   "nom_dossier": "2 mini villas et 1 studio à vendre à Zagtouli, 30 millions",
+   "titre": "À VENDRE À ZAGTOULI",
+   "sous_titre": "2 mini villas + 1 studio",
+   "faits": "Parcelle de 415 m²  ·  Gros œuvre 100 %  ·  Attestation d'attribution",
+   "prix": "30 000 000",
+   "prix_ferme": true,
+   "lieu": "À 500 m du goudron (RN1), après la station Oryx",
+   "confiance": "Signature chez le notaire avec Roogo",
+   "etiquette": "30 millions FCFA",
+   "invite": "Glissez pour voir les 3 logements",
+   "recap": "2 mini villas + 1 studio à Zagtouli  ·  30 000 000 FCFA, prix ferme",
+   "photo_principale": {
+    "chemin": "photos/zag/za7.jpg",
+    "fy": 0.35
+   },
+   "vignettes": [
+    "photos/zag/za9.jpg",
+    "photos/zag/za1.jpg"
+   ],
+   "cartes": [
+    {
+     "photo": "photos/zag/za1.jpg",
+     "fx": 0.5,
+     "fy": 0.5,
+     "titre": "3 logements sur une parcelle de 415 m²"
+    },
+    {
+     "photo": "photos/zag/za9.jpg",
+     "fx": 0.4,
+     "fy": 0.5,
+     "titre": "Gros œuvre terminé à 100 %"
+    },
+    {
+     "photo": "photos/zag/za10.jpg",
+     "fx": 0.5,
+     "fy": 0.5,
+     "titre": "Chaque mini villa : 2 chambres, salon, cuisine"
+    },
+    {
+     "photo": "photos/zag/za4.jpg",
+     "fx": 0.5,
+     "fy": 0.5,
+     "titre": "Parcelle d'angle, portails sur rue"
+    },
+    {
+     "photo": "photos/zag/za8.jpg",
+     "fx": 0.5,
+     "fy": 0.5,
+     "titre": "À 500 m de la RN1, après la station Oryx"
+    }
+   ],
+   "textes": {
+    "principaux": [
+     {
+      "id": "Z1",
+      "angle": "Zagtouli, investisseur",
+      "texte": "🏘️ 3 logements sur une seule parcelle à Zagtouli : habitez-en un, louez les deux autres.\n\n2 mini villas (2 chambres, salon, cuisine, douche chacune) et 1 studio, sur une parcelle d'angle de 415 m². Gros œuvre terminé à 100 %, vous finissez selon vos goûts.\n\nÀ 500 m du goudron (RN1), après la station Oryx. Attestation d'attribution.\n\nPrix ferme : 30 000 000 FCFA. Signature chez le notaire avec Roogo.\n\n📲 WhatsApp : +226 67 00 61 16\n📞 Appel : +226 53 11 11 19\nroogobf.com\n\n#Roogo #Zagtouli #Ouagadougou #InvestissementImmobilier #ImmobilierBurkina"
+     },
+     {
+      "id": "Z2",
+      "angle": "Zagtouli, coût de construction",
+      "texte": "🧱 Pourquoi construire de zéro ?\n\nÀ Zagtouli, le gros œuvre est déjà fait : 2 mini villas et 1 studio sur 415 m², à 500 m de la RN1. Il ne reste que les finitions, à votre goût et à votre rythme.\n\nPrix ferme : 30 000 000 FCFA, attestation d'attribution.\n\nUn chantier presque fini, à vous de le terminer : écrivez-nous sur WhatsApp.\n\n📲 WhatsApp : +226 67 00 61 16\n📞 Appel : +226 53 11 11 19\nroogobf.com\n\n#Roogo #Zagtouli #Ouagadougou #MaisonAVendre #ImmobilierBurkina"
+     }
+    ],
+    "titres_cartes": [
+     "3 logements, 30 millions ferme",
+     "Parcelle d'angle de 415 m²",
+     "Gros œuvre terminé à 100 %",
+     "2 chambres, salon, cuisine",
+     "Portails sur rue",
+     "À 500 m de la RN1",
+     "Habitez-en un, louez les deux autres"
+    ],
+    "description": "Zagtouli, à 500 m de la RN1",
+    "titre_image": "3 logements à Zagtouli, 30 millions",
+    "pre_rempli": "Bonjour, les logements de Zagtouli à 30 millions m'intéressent. Quand visiter ?"
+   },
+   "titre_contact": "3 logements, un seul achat"
+  },
+  {
+   "code": "VEN-010",
+   "slug": "nagrin",
+   "type": "vente",
+   "nom_dossier": "Maison 2 chambres à vendre à Nagrin, 35 millions",
+   "titre": "À VENDRE À NAGRIN",
+   "sous_titre": "Maison 2 chambres en bordure de bois",
+   "faits": "2 chambres  ·  1 douche  ·  2 places de parking  ·  323 m²",
+   "prix": "35 000 000",
+   "prix_ferme": false,
+   "lieu": "Nagrin, Ouagadougou  ·  Visite sur rendez-vous",
+   "confiance": "Document fourni par le vendeur  ·  Signature chez le notaire",
+   "etiquette": "35 millions FCFA",
+   "invite": "Glissez pour découvrir",
+   "recap": "Maison 2 chambres à Nagrin  ·  35 000 000 FCFA",
+   "photo_principale": {
+    "chemin": "photos/nagrin/n9.jpg",
+    "fy": 0.45
+   },
+   "vignettes": [
+    "photos/nagrin/n3.jpg",
+    "photos/nagrin/n1.jpg"
+   ],
+   "cartes": [
+    {
+     "photo": "photos/nagrin/n3.jpg",
+     "fx": 0.5,
+     "fy": 0.6,
+     "titre": "La maison, à l'ombre des arbres"
+    },
+    {
+     "photo": "photos/nagrin/n7.jpg",
+     "fx": 0.5,
+     "fy": 0.6,
+     "titre": "Cour arborée"
+    },
+    {
+     "photo": "photos/nagrin/n10.jpg",
+     "fx": 0.5,
+     "fy": 0.6,
+     "titre": "Parcelle de 323 m²"
+    },
+    {
+     "photo": "photos/nagrin/n13.jpg",
+     "fx": 0.5,
+     "fy": 0.5,
+     "titre": "Accès par une rue large"
+    }
+   ],
+   "textes": {
+    "principaux": [
+     {
+      "id": "N1",
+      "angle": "Nagrin",
+      "texte": "🌳 Maison 2 chambres à Nagrin, sur une grande parcelle de 323 m² en bordure de bois.\n\nUn coin calme et ombragé, 2 places de parking, 1 douche. Document fourni par le vendeur.\n\nPrix : 35 000 000 FCFA. Signature chez le notaire avec Roogo.\n\nÉcrivez-nous sur WhatsApp pour organiser la visite. La maison est habitée : nous fixons le rendez-vous avec les occupants.\n\n📲 WhatsApp : +226 67 00 61 16\n📞 Appel : +226 53 11 11 19\nroogobf.com\n\n#Roogo #Nagrin #Ouagadougou #MaisonAVendre #ImmobilierBurkina"
+     }
+    ],
+    "titres_cartes": [
+     "Maison à Nagrin, 35 millions",
+     "À l'ombre des arbres",
+     "Cour arborée",
+     "Parcelle de 323 m²",
+     "Accès par une rue large",
+     "Au calme, en bordure de bois"
+    ],
+    "description": "Nagrin, Ouagadougou",
+    "titre_image": "Maison à Nagrin, 323 m², 35 millions",
+    "pre_rempli": "Bonjour, la maison de Nagrin à 35 millions m'intéresse. Quand puis-je visiter ?"
+   },
+   "titre_contact": "Votre maison au calme"
+  }
+ ],
+ "multi": {
+  "dossier": "Les 3 biens",
+  "slugs": [
+   "balkuy",
+   "zagtouli",
+   "nagrin"
+  ],
+  "invite": "Glissez pour voir les 3 biens",
+  "lignes": [
+   "Balkuy : villa 2 chambres  ·  35 000 000 FCFA",
+   "Zagtouli : 2 mini villas + studio  ·  30 000 000 FCFA",
+   "Nagrin : maison 2 chambres  ·  35 000 000 FCFA"
+  ],
+  "textes": {
+   "principaux": [
+    {
+     "id": "D3",
+     "angle": "Les 3 biens, diaspora",
+     "texte": "🌍 Vous êtes à l'étranger et vous voulez un bien à Ouaga ? Trois biens sont disponibles maintenant :\n\nBalkuy : villa 2 chambres clé en main, 35 000 000 FCFA.\nZagtouli : 2 mini villas et 1 studio, 30 000 000 FCFA (prix ferme).\nNagrin : maison 2 chambres sur 323 m², 35 000 000 FCFA.\n\nNotre équipe vous fait visiter en appel vidéo WhatsApp, puis Roogo s'occupe des vérifications et de la signature chez le notaire.\n\n📲 WhatsApp : +226 67 00 61 16\n📞 Appel : +226 53 11 11 19\nroogobf.com\n\n#Roogo #Ouagadougou #DiasporaBurkinabe #MaisonAVendre #ImmobilierBurkina"
+    },
+    {
+     "id": "E",
+     "angle": "Reciblage, biens toujours disponibles",
+     "texte": "🔑 Vous les avez vus : ces 3 biens sont toujours disponibles.\n\nBalkuy : villa 2 chambres clé en main, 35 000 000 FCFA.\nZagtouli : 2 mini villas et 1 studio, 30 000 000 FCFA (prix ferme).\nNagrin : maison 2 chambres sur 323 m², 35 000 000 FCFA.\n\nCe sont les meilleures affaires que vous trouverez à Ouaga !\n\n📲 WhatsApp : +226 67 00 61 16\n📞 Appel : +226 53 11 11 19\nroogobf.com\n\n#Roogo #Ouagadougou #MaisonAVendre #VillaAVendre #ImmobilierBurkina"
+    }
+   ],
+   "titres_cartes": [
+    "Balkuy, villa clé en main, 35 millions",
+    "Zagtouli, 3 logements, 30 millions",
+    "Nagrin, maison 323 m², 35 millions",
+    "Trois biens prêts à vendre"
+   ],
+   "description": "3 biens à vendre à Ouagadougou",
+   "pre_rempli": "Bonjour, je voudrais visiter un de vos biens : Balkuy, Zagtouli ou Nagrin."
+  },
+  "titre_contact": "Balkuy, Zagtouli, Nagrin"
+ }
+}

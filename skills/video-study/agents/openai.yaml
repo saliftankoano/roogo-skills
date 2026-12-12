@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video study"
+  short_description: "Measure a video's layers and plan what to borrow"
+  default_prompt: "Use $video-study on this video: measure its picture and sound, break it into layers, and give a swap sheet filtered through our style profile."

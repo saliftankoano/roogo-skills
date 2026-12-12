@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chansons Roogo"
+  short_description: "Roogo songs and instrumentals written for Suno"
+  default_prompt: "Use $chansons-roogo to write a Roogo song for Suno: style text, bracket-tagged lyrics, best video use, tags and a catalogue entry."

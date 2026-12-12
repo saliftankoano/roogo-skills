@@ -1,0 +1,4 @@
+interface:
+  display_name: "Saucy artifacts"
+  short_description: "Visual, story-led, animated pages in Roogo's style"
+  default_prompt: "Use $saucy-artifacts to turn this into a visual page: one visual per idea, short story-like text and smooth GSAP motion."
