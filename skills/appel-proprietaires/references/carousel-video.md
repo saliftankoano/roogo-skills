@@ -16,18 +16,28 @@ beyond, give tighter push-in variants of the same photograph.
 
 ## Word timing
 
-Get word timestamps from a local transcription of the narration. When the
-transcriber mishears place names or numbers, which is common, do not fight it
-word by word. Anchor on its **segment-level** timestamps, which stay reliable
-even when the words are garbled, substitute the known-correct script text for
-each segment, assert that the segment count and order match, and distribute
-those words evenly across each segment window.
+Get word timestamps from a transcription of the final processed narration (a
+local whisper run with `--word-timestamps True`, or `fal.py transcribe`). When
+the transcriber mishears place names or numbers, which is common with
+Burkinabe neighbourhood names (Wayalghin, Dassasgho, Sanyiri, Kamboinsin), do
+not fight it word by word. Anchor on its **segment-level** timestamps, which
+stay reliable even when the words are garbled, substitute the known-correct
+script text for each segment, assert that the segment count and order match,
+and distribute those words evenly across each segment window.
+[scripts/ass_captions.py](../scripts/ass_captions.py) does this with
+`--script-segments`. For the spliced reusable outro, use its stored segment
+timestamps with `--append-segments` and `--append-offset` instead of
+re-transcribing it.
 
 ## Slides
 
 One image per criterion: exterior, empty living room, kitchen, shower,
-courtyard. All empty and modest. Add PIL cards on the flat terracotta field for
-the budget and the call to action.
+courtyard. All empty and modest. Use real photos first when they match the
+ask; generate only the gaps, through the `fal-roogo` helper (`fal.py image
+--ratio 9:16`, gpt-image-2 at medium quality), after its cost estimate is
+approved. Add PIL cards on the flat terracotta field for the budget and the
+call to action with [scripts/brand_cards.py](../scripts/brand_cards.py); the
+budget card's footer reads "Le loyer vous est versé via Roogo".
 
 **Pacing:** no slide holds longer than about five seconds. A ten-second opening
 kills retention. Cover a long hook with two or three cuts of the same subject,
@@ -59,19 +69,29 @@ the last clip needs to match a target audio duration.
 
 ## Burned-in captions
 
-Burned-in captions are mandatory for vertical social video.
+Burned-in captions are mandatory for this format. Build the ASS track with
+[scripts/ass_captions.py](../scripts/ass_captions.py).
 
-- Build an ASS track from the corrected word timings.
-- Break chunks at punctuation, and **width-check each chunk in the real font**
+- Build from the corrected word timings; the built-in fixes restore "Roogo",
+  "Burkina" and "Ouaga" from the spoken respellings, and `--fix WRONG=RIGHT`
+  adds place names.
+- Break chunks at punctuation and **width-check each chunk in the real font**
   against the usable canvas width rather than capping at a blind word count.
   Long place names overflow a four-word cap.
 - Urbanist Bold near 78 pixels on a 1920-tall canvas, white fill with a navy
-  outline, bottom-center with a bottom margin around 220 to 360 so the
-  platform's own interface stays clear.
+  outline.
+- **Position toward the vertical centre**, clear of the cards and any other
+  on-screen graphic, never on the bottom edge where the platform's own
+  interface covers them. The script's default bottom margin of 760 on a
+  1920-tall canvas places the line just below the centre.
+- Captions never sit over a brand card, which carries its own text: pass each
+  card's real post-transition window with `--hide`, and hide from the start of
+  the last card to the end so captions **end before the end card**. Take the
+  windows from [scripts/xfade_timeline.py](../scripts/xfade_timeline.py).
 - The `[Events]` format header must list all ten fields, including `Name`:
   `Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text`.
   Dropping `Name` leaks a leading comma into every rendered caption line, which
-  is easy to miss when checking a single frame.
+  is easy to miss when checking a single frame. The script writes it correctly.
 
 ## Audio mix
 
@@ -79,10 +99,16 @@ Measure, do not guess. Run a volume detection pass on the raw narration and on
 the music. Target a narration peak near -3 dB, boosting the generated track as
 needed, and place the music roughly 10 dB under the narration mean. Fade the
 music in about 1.5 seconds before speech starts and out at the end. Verify the
-mixed file with a second volume detection pass.
+mixed file with a second volume detection pass: the voice segment should land
+near a -25 dB mean and a -6 dB peak. For scale, one ElevenLabs narration
+needed `volume=9dB`, and a song mastered at a -3 dB peak sat right at
+`volume=0.11`; measure each build anyway.
 
-Choose music from a rights-cleared instrumental library. Any commercial track
-needs a rights check before it reaches a published ad.
+Choose music from the project's rights-cleared library. For Roogo that is the
+vault's `Musique/` library: start at its `Index`, pick from
+`Musique/Instrumentales/`, keep the source file intact and trim or duck a copy
+in the video project. Folder membership alone does not establish a license;
+any commercial track needs a rights check before it reaches a published ad.
 
 ## Watermark
 
@@ -95,3 +121,8 @@ already show a full centered logo, using an `enable` expression built from the
 
 Spot-check frames at the start, at each transition, over each card, and at the
 very end. One checked frame is not evidence that a chained render is correct.
+Check that no caption touches a card or the bottom platform area.
+
+Save finished exports with French descriptive filenames into the delivery
+folder described in [captions-and-publishing.md](captions-and-publishing.md);
+working files stay in the conversation's working folder.

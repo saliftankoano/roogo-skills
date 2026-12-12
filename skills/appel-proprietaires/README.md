@@ -1,4 +1,4 @@
-# Appel a proprietaires
+# Appel à propriétaires
 
 Turn one renter or buyer demand into a ready-to-post owner call-out ad bundle:
 a narrated vertical carousel video with burned-in French captions, plus the
@@ -23,69 +23,81 @@ Use a different tool when:
 
 ## Install
 
-Copy this directory into your configured Codex user skills directory, commonly
-`~/.codex/skills/appel-proprietaires`. If it is already there, compare and back
-up the existing copy before replacing it.
+Copy this directory into your skills directory: `~/.codex/skills/appel-proprietaires`
+for Codex or `~/.claude/skills/appel-proprietaires` for Claude Code. Install the
+`fal-roogo` skill from this repository next to it; its `fal.py` helper is the
+route for images and Alimata. If a copy already exists, compare and back it up
+before replacing it.
 
 ## Requirements
 
-- A media generation and text-to-speech toolchain the agent can call, already
-  authenticated. Narration runs on ElevenLabs by default, or on Cartesia when
-  you ask for it; the package documents both.
+- Narration: Sandrine, the default narrator, on Cartesia (`CARTESIA_API_KEY`
+  or the documented macOS Keychain item); or Alimata on ElevenLabs through the
+  `fal-roogo` skill's `fal.py` helper, which also generates any missing
+  images. The helper reads its own key and prints a cost estimate; nothing is
+  spent until you approve it and the command is rerun with `--yes`. Wonda is
+  not used.
 - `ffmpeg` and `ffprobe`.
 - Python with `Pillow` for on-screen text and cards, and `python-docx` for the
   caption document.
-- A local transcription tool for word timestamps.
-- Your own brand assets: the variable brand font, the transparent logo, and a
-  rights-cleared instrumental music library. None of these are bundled here,
-  and this package grants no rights to them.
+- A transcription tool for word and segment timestamps (local whisper, or
+  `fal.py transcribe`).
+- Your own brand assets, none of them bundled: for Roogo, the Urbanist font
+  and the logo from the Roogo app repository (`assets/fonts/urbanist.ttf`,
+  `assets/images/logo_160.png`), the vault's `Musique/` library, and the
+  reusable closing narration clip kept in the team's reusable-assets folder.
 
-If narration authentication fails, or the configured voice is unavailable,
-stop and ask. Do not substitute another voice or another image model silently.
+If authentication fails, or the selected voice is unavailable, stop and ask.
+Do not substitute another voice or another image model silently.
 
 ## Example prompt
-
-You can also request your language-matched **Salif French** or **Salif English**
-Cartesia voice; the [voice reference](references/cartesia.md) carries the exact
-mappings. English requires an explicitly approved adaptation of this French format.
-Existing narrator defaults, voice rights and generation approval still apply.
 
 ```text
 $appel-proprietaires A client is looking for a shop on the Nora road, between
 the grocery and the courthouse, to sell cosmetics, budget 50 000 FCFA a month,
-urgent. Contact number in the ad: the campaign number I gave you. Start with
-the script and the music pick only, no generation yet. Confirm the spelling of
-every place name with me before anything is rendered.
+urgent. Start with the script and the music pick only, no generation yet.
+Confirm the spelling of every place name with me before anything is rendered.
 ```
+
+You can also ask for Alimata instead of Sandrine, or for your language-matched
+**Salif French** or **Salif English** Cartesia voice; the
+[Cartesia reference](references/cartesia.md) carries the exact mappings.
+English requires an explicitly approved adaptation of this French format.
 
 ## What you get
 
-1. A script, approved by you before anything is generated.
-2. A music selection from a rights-cleared library, approved with the script.
-3. Narration in the Roogo narrator voice, on your chosen provider, with the
-   phone number spoken as number pairs and verified by re-transcription.
+1. A script, approved by you before anything is generated, shown as the
+   on-screen text and as the spoken text with its respellings ("Rohgo" for
+   Roogo, "Waga" for Ouaga, the phone number as French number pairs).
+2. A music selection from the rights-cleared library, approved with the script.
+3. Narration in one voice, Sandrine by default, after you approve a short
+   sample by ear. The standard closing lines and phone number come from a
+   reusable, already verified clip spliced onto the new section.
 4. A 1080x1920 carousel video, roughly 35 to 40 seconds, with burned-in
-   captions, brand cards, a measured audio mix, and the corner watermark.
-5. A French caption document covering the video title, the short-form caption,
-   the page post, a group repost with a share ask, and publishing notes.
+   captions toward the vertical centre, brand cards, a measured audio mix, and
+   the corner watermark.
+5. A French caption document: video title, TikTok caption, page post, a group
+   repost with a share ask, and publishing notes. Each caption has 5 targeted
+   hashtags, the phone number and roogobf.com on its own line.
 
 The 4:5 static poster is a separate format, produced only when you ask for it.
 
 ## Review checkpoints
 
-You are asked to approve the script and the music before any paid generation,
-and to confirm place-name spelling before anything is published. The agent
-verifies the render itself: the canvas is exactly 1080x1920, video and audio
-durations agree, the spoken number reads back as pairs, captions fit the frame
-in the real font, and the watermark is absent over full-logo cards.
+You approve the script and music, every cost estimate, and the voice sample
+by ear before the full narration, and you confirm place-name spelling. Nothing
+is posted without your written OK. The agent verifies the render itself: the
+canvas is exactly 1080x1920, video and audio durations agree, the spoken
+number reads back as pairs, captions fit the frame in the real font and stay
+off the cards, and the watermark is absent over full-logo cards.
 
 ## Limits
 
 - This package is instructions and helpers, not a rendering service. It
-  provisions no credentials, fonts, logos, music, or footage.
+  provisions no credentials, fonts, logos, music, footage or audio clips.
 - The voice IDs it names are configuration, not permission to use those voices.
-- A reusable closing clip belongs to the voice that produced it. Changing
-  provider mid-campaign means regenerating it, not mixing two voices in one ad.
+- A reusable closing clip belongs to the voice that produced it. Switching
+  voice means regenerating it, never mixing two voices in one ad.
 - Generated housing imagery must match the stated budget and must never reuse
   furnished listing photography for a modest unfurnished ask.
 - No guarantee of rental may be promised in the copy.
@@ -98,7 +110,9 @@ in the real font, and the watermark is absent over full-logo cards.
 - [Narration](references/narration.md), and the provider references for
   [ElevenLabs](references/elevenlabs.md) and [Cartesia](references/cartesia.md)
 - [Carousel video](references/carousel-video.md)
-- [Captions, tracking, and naming](references/captions-and-publishing.md)
+- [Captions, hashtags, approval, delivery, and naming](references/captions-and-publishing.md)
 - [Static poster, on request](references/static-poster.md)
-- Helpers: [watermark_badge.py](scripts/watermark_badge.py) and
-  [xfade_timeline.py](scripts/xfade_timeline.py)
+- Helpers: [ass_captions.py](scripts/ass_captions.py),
+  [brand_cards.py](scripts/brand_cards.py),
+  [xfade_timeline.py](scripts/xfade_timeline.py) and
+  [watermark_badge.py](scripts/watermark_badge.py)

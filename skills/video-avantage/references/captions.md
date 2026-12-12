@@ -10,35 +10,39 @@ them and become unreadable.
 
 ## Build
 
-1. **Word timestamps** come from transcribing the fully mixed narration track.
-   Upload the extracted audio, not the video; the transcription operation
-   accepts audio attachments only.
-2. **Chunk the words** into short display groups, resetting every four words or
-   at sentence-ending punctuation.
-3. **Render each state** as a PNG with PIL: the accumulated line with the
-   current word highlighted in an orange rounded box, white fill with a black
-   stroke, in Nunito ExtraBold.
-4. **Position per segment.** Assign each chunk a centre-Y based on what is
-   already on screen at that moment. A segment showing a comparison card gets
-   captions just below the card; a segment with bottom price labels gets
-   captions in the upper middle; a segment with dense centred text gets
-   captions in whatever clear space remains. Toward the centre, never the
-   bottom edge, never over a graphic.
-5. **Composite as one flattened overlay track.** Render every caption state as
-   a short looped clip, concatenate them into a single transparent video track,
-   then perform exactly one overlay of that track onto the base video.
+[scripts/build_captions.py](../scripts/build_captions.py) does steps 2 to 6;
+`--dry-run` prints the frame plan without rendering.
+
+1. **Word timestamps** come from transcribing the fully mixed narration with
+   the fal helper (`fal.py transcribe --audio vo.mp3 --out words.json`, after
+   the estimate and the requester's OK). Pass the extracted audio, not the
+   video.
+2. **Restore on-screen spellings.** The transcript holds what was spoken, so
+   "Rohgo", "Rogo", "Rougo" and similar become "Roogo" again, and "Bourkina"
+   becomes "Burkina". Add project-specific fixes with `--fix HEARD=SHOWN`, and
+   check proper nouns against the approved script.
+3. **Chunk the words** into short groups, closing every four words or at
+   sentence-ending punctuation.
+4. **Render each state** as a PNG: the accumulated line with the current word
+   in an orange rounded box, white fill with a black stroke, Urbanist
+   ExtraBold.
+5. **Position per segment.** The plan file gives each segment a centre-Y based
+   on what is on screen then: just below a comparison card, upper middle above
+   bottom price labels, whatever clear space remains around dense centred
+   text. Toward the vertical centre, never the bottom edge, never over a
+   graphic. Set `end_captions_at` so captions stop before the end card.
+6. **Composite as one flattened overlay track.** Every state becomes a short
+   looped clip, the clips are concatenated into one transparent track, and that
+   track is overlaid once.
 
    Never chain many individually timed overlay filters. One attempt chained
    about a hundred timed overlays in a single filter graph and ran for over
-   three hours before being killed, because every overlay stage reprocesses the
-   whole video even when its enable window is mostly false. The flattened track
-   produces the same result in seconds.
-6. **Use frame-exact accounting when concatenating**, not a per-clip duration in
-   seconds. Seconds-based durations round independently and accumulate drift;
-   one build landed the caption track three seconds out of sync with a 46
-   second video after about 114 clips. Compute each clip's frame count as the
-   difference between successive **rounded cumulative** target frames. See
-   [scripts/caption_timing.py](../scripts/caption_timing.py).
+   three hours before being killed; the flattened track takes seconds.
+7. **Frame-exact accounting.** Each clip's frame count is the difference
+   between successive **rounded cumulative** target frames, never a per-clip
+   duration in seconds; seconds drifted one build three seconds out of sync
+   over about 114 clips. The script uses
+   [scripts/caption_timing.py](../scripts/caption_timing.py) for this.
 
 ## Check
 

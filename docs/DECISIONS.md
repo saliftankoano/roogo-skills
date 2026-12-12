@@ -4,6 +4,16 @@ Why we made non-obvious choices. See [SYSTEM.md](SYSTEM.md) for mechanisms,
 [DOMAIN.md](DOMAIN.md) for terminology, [CHANGELOG.md](CHANGELOG.md) for shipped
 changes, and [ROADMAP.md](ROADMAP.md) for unfinished commitments.
 
+### The repo versions of the four video skills become the only versions — 2026-12-12
+
+**Decision:** `appel-proprietaires`, `video-avantage`, `milestone` and `visite-pov` are brought up to the vault's current production standards and absorb what only the private local copies had, so one package serves Claude and Codex. Narration defaults to Sandrine (Cartesia) with Alimata as the plain-TTS ElevenLabs option through `fal.py`; "Rohgo" is the TTS spelling for every voice; captions sit toward the centre; every paid generation shows the fal estimate and waits for an OK; seedance-2 is allowed only for milestones, character clips use Kling 2.5 Turbo Pro plus VEED Fabric; 5 hashtags per caption; music and finals point at the vault. The visite-pov outro takes the 2026-10-10 headline and dimming changes without the divider bar.
+
+**Why:** A comparison on 2026-12-12 found neither version right: the repo copies (2026-09-09) predated the fal switch, the Rohgo spelling and the Sandrine default, while the local copies depended on paths on one Mac and a Wonda-era playbook. Codex had just been given the stale repo copies. Salif approved one fix PR.
+
+**Ruled out / alternatives:** Keeping two versions in sync by hand (they had already drifted for three months). Shipping the reusable outro mp3 (it predates Rohgo and the Sandrine default; it is regenerated outside the repo after a cost OK).
+
+**Status:** Settled. The reusable appel-proprietaires outro clip still needs regenerating with Sandrine and Rohgo.
+
 ### Every Roogo-made Claude skill moves into roogo-skills — 2026-12-12
 
 **Decision:** Publish `video-study`, `social-carousels`, `chansons-roogo`, `pubs-meta`, `saucy-artifacts` and `roogo-mobile` here, so Claude and Codex both install them from one place. Each gets a human guide and `agents/openai.yaml`; absolute vault paths, ad account IDs, private artifact links and personal account names are replaced by pointers to the private vault. The retention skills (PR #14) and `fal-roogo` (PR #18) stay in their own PRs. `cardboard` was removed instead of migrated.

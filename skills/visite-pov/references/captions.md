@@ -1,6 +1,8 @@
 # French captions for posting
 
-Staff paste the caption with the video in WhatsApp, then post it. These
+Staff paste the caption with the video in WhatsApp, then post it. Nothing is
+posted or scheduled until Salif has approved the final video and this text in
+writing. These
 copy-paste captions may use a light touch of emoji and real blank lines. No em
 dashes.
 
@@ -13,10 +15,17 @@ dashes.
 4. "Avec Roogo, on s'occupe de tout, de la visite jusqu'au notaire."
 5. "📞 Appel ou WhatsApp : +226 67 00 61 16", then "🌐 roogobf.com" on its own
    line, then "Toutes nos annonces sur roogobf.com et sur l'application Roogo."
-6. About ten hashtags: #Roogo, the neighborhood, #Ouagadougou #Ouaga
-   #BurkinaFaso, the property type (#ParcelleAVendre #TerrainAVendre),
-   #ImmobilierBurkina; add #DiasporaBurkinabe #InvestirAuBurkina for diaspora
-   variants.
+6. Exactly 5 hashtags, targeted to this video's goal (vault note
+   `04 Marketing/Hashtag rules.md`):
+   - Instagram and Facebook: #Roogo #Ouagadougou #ImmobilierBurkina, plus the
+     neighborhood and the property type (#ParcelleAVendre, #MaisonALouer). For
+     a diaspora variant, #DiasporaBurkinabe replaces one of the two.
+   - TikTok: #burkinatiktok #ouagadougou #fyp, plus the property type and
+     #ImmobilierBurkina (or the neighborhood). Write "Roogo" in the text
+     instead of #Roogo.
+   - WhatsApp Status: no hashtags.
+   Search each chosen tag on the platform before posting; swap any that shows
+   no recent Burkina posts.
 
 Add the direct listing link only when its address matches the property. Do not
 promise things the listing does not state, for example that a buyer abroad can
@@ -42,5 +51,11 @@ Avec Roogo, on s'occupe de tout, de la visite jusqu'au notaire.
 
 Toutes nos annonces sur roogobf.com et sur l'application Roogo.
 
-#Roogo #Tanghin #Ouagadougou #Ouaga #BurkinaFaso #ParcelleAVendre #TerrainAVendre #ImmobilierBurkina #Immobilier226 #Construire
+#Roogo #Ouagadougou #ImmobilierBurkina #Tanghin #ParcelleAVendre
+```
+
+The same post on TikTok ends with:
+
+```
+#burkinatiktok #ouagadougou #fyp #ParcelleAVendre #ImmobilierBurkina
 ```

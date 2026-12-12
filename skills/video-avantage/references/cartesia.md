@@ -1,105 +1,76 @@
-# Cartesia narration and dialogue
+# Cartesia narration
 
-Use this reference when Cartesia is the selected provider. Also follow the
-provider-independent workflow in
+Use this reference when Cartesia is the provider, which is the default for the
+narrator. Also follow the provider-independent workflow in
 [narration-and-voice.md](narration-and-voice.md).
 
-ElevenLabs remains the default for this format. Cartesia is approved when the
-requester asks for it, when a needed voice is unavailable, or when the cast is
-better served by its approved voices.
+Sandrine is the default narrator for all Roogo voice-overs (confirmed by Salif
+on 2026-12-06). Cartesia voices do not go through the fal helper; they run on
+Roogo's own Cartesia account.
 
 ## Approved cast
 
 - **Sandrine**, voice ID `2435841c-fce7-4fd5-aed1-dc7008eb7d20`; provider
-  catalog name `Sandrine rtb`. Approachable instructor register; the narrator
-  role for this format on Cartesia.
-- **Salif French**, voice ID `16dba105-0026-4ff7-bf90-12562786a97c`; previously
-  listed as Salif / `Salif voice`. French (`fr`) host and presenter.
-- **Salif English**, voice ID `c84975e2-dba8-45ae-9fd7-53f2590ea7d2`.
-  English (`en`) host and presenter for an explicitly English production.
-- **Wendata Nathalie Kaoré**, voice ID
-  `fe4cf239-7292-499d-95a1-59c03e9caf2f`. Slower, careful delivery for complex
-  material; use when a comparison card needs the numbers landed deliberately.
+  catalog name `Sandrine rtb`. Model `sonic-3.5`, language `fr`. The narrator.
+- **Salif French**, voice ID `16dba105-0026-4ff7-bf90-12562786a97c`. French host
+  and presenter, only when Salif presents.
+- **Salif English**, voice ID `c84975e2-dba8-45ae-9fd7-53f2590ea7d2`. English
+  host and presenter for an explicitly English production.
 
-Treat these names and ID mappings as user-provided voice-catalog metadata.
-Choose by narrative function, not by novelty, and audition every selected voice
-in the approved language before a paid batch. Model level language support does not prove that
-an individual voice is a good language or brand fit.
+No other Cartesia voice is approved for this format. Stock French voices and
+earlier clones were rejected because they do not sound African. Treat these
+names and IDs as user-provided catalog metadata; they do not authorize paid
+generation or another person's voice use.
 
-In a multi-voice film, keep each voice on complete scene-sized segments, declare
-its role, and loudness-match the handoffs.
-
-Salif supplied both own-voice mappings for reuse on 2026-09-09. When his voice is
-selected, match it to the approved narration language; ask if ambiguous. Do not
-change this format's French-language or narrator defaults merely because an English
-voice is listed. The mappings do not authorize paid generation or other users'
-voice use, replace an approved cast, or overwrite saved provider profiles.
-
-## Direction without emotion tags
+## Direction through punctuation
 
 Cartesia has no bracketed emotion-tag convention, and pasting ElevenLabs-style
-tags into a transcript risks having them spoken aloud. Direct delivery instead
-through, in order of preference:
+tags risks having them spoken aloud. Write each transcript as a performance:
 
-1. **Casting.** Pick the voice whose native register already matches the beat.
-   A resigned line and a confident line are usually two different voices in this
-   format anyway, because they are two different characters.
-2. **Punctuation.** Question marks, ellipses, and sentence length carry most of
-   the delivery.
-3. **Break tags**, for a deliberate silence before a question, a list, or a new
-   premise, for example
-   `Et le résultat ?<break time="600ms"/>Deux fois plus.` Keep the punctuation
-   before the tag and do not chain tags; chains split linguistic context and
-   produce unnatural delivery.
-4. **The optional speed, emotion, and volume controls**, last. Do not touch them
-   until the unmodified sample has been auditioned. When one is used, record it
-   in the manifest and regenerate the approval sample, because it can materially
-   change delivery.
+1. **Punctuation first.** Question marks, "...", full stops between list items,
+   "!", and commas around a stressed word carry the delivery. Sandrine reads it
+   well on her own: an exclamation on the opener, a setup and reveal ("Et pas
+   n'importe où : ..."), and a question answered at once all land without tags.
+2. **At most one break tag per meaningful boundary**, 300 to 650 ms, with the
+   punctuation kept before it and never chained, for example
+   `Et le résultat ?<break time="500ms"/>Deux fois plus.`
+3. **Fit timing with punctuation before the speed control.** The emotion
+   control is English-only, so it is not used for French.
+4. Render **two or three punctuation variants** of any key line for the
+   requester to choose by ear, and transcribe them to confirm no markup is
+   spoken.
 
-Verify by transcribing a sample that no markup was spoken aloud, exactly as was
-done when the tag convention was validated on the other provider.
+When a speed or volume control is used, record it in the manifest and
+regenerate the approval sample.
+
+## Brand name and respellings
+
+Write **Rohgo** for Roogo in every transcript, as for every other voice, plus
+the other respellings in [narration-and-voice.md](narration-and-voice.md)
+("Bourkina", "Waga", phone numbers in French pairs). Confirm by ear on a short
+test clip before building the full video.
 
 ## Production defaults
 
-- Read credentials from `CARTESIA_API_KEY`; never expose or commit the value.
-  On macOS, a reusable alternative is a generic login-Keychain item with service
-  `ai.cartesia.api-key` and account `default`. Retrieve only the password with
-  `/usr/bin/security find-generic-password -s ai.cartesia.api-key -a default -w`,
-  without printing or logging it.
-- For a known script, prefer the bytes endpoint or the official SDK's
-  file-generation method. WebSocket and SSE add nothing when the transcript is
-  already written and approved.
-- Set the language to `fr`, or `en` for an explicitly approved English production.
-- Prefer `sonic-3.5`. Pin a dated stable snapshot when a build must be
-  reproducible; do not use a floating latest alias for a delivered video.
-- Generate a lossless WAV source at 44.1 or 48 kHz, then normalize and encode
-  the delivery format. Do not use raw PCM unless the caller also records and
-  applies its encoding metadata.
+- Read credentials from `CARTESIA_API_KEY`, or on macOS from a login-Keychain
+  generic password (service `ai.cartesia.api-key`, account `default`) retrieved
+  with `/usr/bin/security find-generic-password -s ai.cartesia.api-key -a default -w`.
+  Never print, log, or commit the value.
+- For a known script use the bytes endpoint or the official SDK's
+  file-generation method; streaming adds nothing for an approved transcript.
+- Prefer `sonic-3.5`; pin a dated snapshot when a build must be reproducible.
+- Generate lossless WAV at 44.1 or 48 kHz, then normalise and encode.
 
 ## API shape
 
 Use the current official SDK or `POST /tts/bytes` with the required API version
-header. A typical request contains:
-
-- `model_id`: the chosen stable Sonic model or pinned snapshot;
-- `transcript`: one complete scene-sized utterance;
-- `voice`: ID mode with the approved voice ID;
-- `language`: `fr`, or `en` for an approved English production;
-- `output_format`: WAV, `pcm_s16le`, 44.1 kHz.
-
-## Brand name pronunciation
-
-Generate a plain-transcript sample first. Only if the brand name is wrong,
-correct it with a Cartesia pronunciation dictionary on a current Sonic model and
-store the dictionary ID in the voice contract. Do not carry the ElevenLabs
-respelling across providers; it is a workaround for a different model and can
-make this one worse.
-
-Confirm the corrected pronunciation by ear before building the full video.
+header: `model_id`, `transcript` (one scene-sized utterance), `voice` in ID mode,
+`language` (`fr`, or `en` for an approved English production), and an
+`output_format` of WAV `pcm_s16le` at 44.1 kHz.
 
 ## Lip sync
 
-A character line generated here cannot be laid under footage whose mouth was
-animated to a take from another voice or another provider. Regenerate that shot
-as a non-verbal reaction clip instead; see
-[narration-and-voice.md](narration-and-voice.md).
+A line generated here cannot be laid under footage whose mouth was animated to
+another take, voice, or provider. A VEED Fabric shot must be driven by the exact
+approved audio file; if the line changes, regenerate the shot or replace it with
+a non-verbal reaction. See [character-clips.md](character-clips.md).

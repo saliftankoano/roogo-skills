@@ -33,13 +33,24 @@ act before the instructions:
 7. **What the owner gains**, including how the rent reaches them.
 8. **Call to action** with the phone number spoken in words.
 
+Steps 7 and 8 are normally the reusable closing clip (see
+[narration.md](narration.md)), so the new script usually covers steps 1 to 6
+and ends where the standard outro begins. A typical opener: "Propriétaires,
+écoutez bien ! Un client recherche activement une maison à X, en ce moment
+même." Keep the spoken French simple ("on s'occupe de tout", not formal
+phrasing).
+
+Show the requester two versions of the script side by side: the on-screen
+text and the text sent to the voice, with the respellings applied ("Rohgo",
+"Waga", number pairs).
+
 Get the script approved before generating narration, images, or music. The
 script is cheap to change; a generated carousel is not.
 
 ## Claim discipline
 
-- Do not promise a guarantee of rental. State that the rent is paid to the
-  owner through the platform.
+- Do not promise a guarantee of rental ("garanti"). Use the exact line "Le
+  loyer vous est versé via Roogo".
 - Do not invent client details, timelines, or amounts that the requester did
   not state.
 - Do not advertise a property as available. This format calls owners in; it

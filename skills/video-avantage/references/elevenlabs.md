@@ -1,57 +1,63 @@
-# ElevenLabs narration and dialogue
+# ElevenLabs narration and dialogue (through fal)
 
-Use this reference when ElevenLabs is the selected provider. Also follow the
-provider-independent workflow in
-[narration-and-voice.md](narration-and-voice.md).
+Use this reference when an ElevenLabs voice is needed: Alimata as the narrator
+option, or Jerome and Isac as named characters. Also follow the
+provider-independent workflow in [narration-and-voice.md](narration-and-voice.md).
+
+All ElevenLabs calls go through the house fal helper, `scripts/fal.py` in the
+`fal-roogo` skill (in this repository at `skills/fal-roogo/scripts/fal.py`).
+No `ELEVENLABS_API_KEY` is needed or used. The helper reads its own key; never
+read, print, or copy it, and never call fal another way to get around the
+estimate.
 
 ## Cast
 
-- **Alimata**, voice ID `4SFJvuIUvxaPLgk8FoK3`. The default narrator. Other
-  packages in this repository label the same ID `Rapoko`, with the provider
-  catalog name `Ropako-voice`; keep the exact ID and catalog name in manifests
-  whichever label the copy uses.
-- **Jerome**, voice ID `YwEKgPNrswweXodAZi29`. A male African-accented voice,
-  identified by the user as Cameroonian. Used for named characters.
+- **Alimata**, voice ID `4SFJvuIUvxaPLgk8FoK3`, `eleven_multilingual_v2`. The
+  default ElevenLabs voice again since 2026-12-06. Some older packages label the
+  same ID `Rapoko` (catalog name `Ropako-voice`); keep the exact ID in
+  manifests whichever label the copy uses.
+- **Jerome**, voice ID `YwEKgPNrswweXodAZi29`. Male, African-accented. Named
+  characters.
 - **Isac**, voice ID `SomyDQQmnE7TsltdiDgp`. A second male character voice.
 
-Treat these names and ID mappings as user-provided voice-catalog metadata.
-Reuse a character voice when the requester asks for it by name or by exact ID;
-do not substitute one for another without approval.
+Do not substitute one voice for another without approval.
 
-## The narrator uses the plain endpoint
+## Alimata: plain text-to-speech only
 
-Generate the narrator through the **plain text-to-speech endpoint**, with no
-bracketed emotion tags.
+```text
+python3 <fal-roogo>/scripts/fal.py speech --text-file narrateur.txt --out vo_hook.mp3
+```
 
-An attempt to move her to the dialogue endpoint with stacked emotion tags at low
-stability was rejected outright: it does not sound like the same person, even
-with an identical voice ID. Take delivery and tone from **punctuation** instead:
-exclamation marks, ellipses, question marks.
+That prints the estimate; rerun with `--yes` after the requester's OK. No
+bracketed emotion tags and never the dialogue endpoint: both make her sound
+"sharp", not like Alimata. Take tone from punctuation (exclamation marks,
+ellipses, question marks). She varies from take to take, so transcribe every
+take and, if one line is wrong, splice the correct line from another take with
+the same settings at a natural pause rather than regenerating everything.
+Lowering stability below the default made her worse.
 
-## Named characters use the dialogue endpoint
+## Named characters: the dialogue endpoint with tags
 
-Characters playing a role use the **dialogue endpoint**, with one entry in the
-speaker list and one or two bracketed emotion tags prefixed to the line, for
-example `[resigned, quietly disappointed]` or `[pleased, confident, warm]`, at
-stability around 0.45.
+```text
+python3 <fal-roogo>/scripts/fal.py dialogue --script lignes.json --stability 0.45 --out scene2.mp3
+```
 
-The endpoint reads bracketed tags as delivery direction and never speaks them
-aloud, confirmed by transcribing the result. Three or more tags, or stability
-below about 0.35, reads as overacted and robotic rather than expressive.
+`lignes.json` is a list of `{"voice": "<id>", "text": "..."}`. Prefix one or two
+bracketed tags to a line, for example `[resigned, quietly disappointed]` or
+`[pleased, confident, warm]`, at stability around 0.45. The endpoint reads tags
+as direction and does not speak them; confirm by transcribing. Three or more
+tags, or stability below about 0.35, sounds overacted.
 
-## Credentials and settings
+## Brand name and respellings
 
-- Read credentials from `ELEVENLABS_API_KEY`; never expose or commit the value.
-- Preserve the exact approved voice IDs, model, output format, stability,
-  similarity, style, speaker boost, and speed settings in the manifest.
-- Prefer a stable multilingual model for French, and test the brand name and any
-  numeric claim in the approval sample.
-- Generate scene-sized files into isolated temporary storage, validate them,
-  then normalize and replace the stable paths.
+Write **Rohgo** for Roogo in narration and dialogue text, never on screen, plus
+the other respellings in [narration-and-voice.md](narration-and-voice.md). The
+older "Rôogo" spelling was replaced on 2026-09-28. Confirm by ear on a short
+test clip.
 
-## Brand name pronunciation
+## Settings and files
 
-Spell the brand name `Rôogo` in narration and dialogue prompt text only, never
-on screen. This was confirmed correct by ear on short test clips. An
-intermediate attempt, `Rougo`, overshot into a full French vowel and was
-rejected as well.
+- Record voice IDs, model, stability, similarity, speed, and the exact text in
+  the manifest.
+- Generate scene-sized files in the conversation's working folder, validate
+  them, then normalise. Never write outputs into a repository.
