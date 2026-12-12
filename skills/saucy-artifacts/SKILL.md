@@ -2,87 +2,118 @@
 name: saucy-artifacts
 description: >-
   Extension of the built-in artifact-design skill, always loaded right after it.
-  Salif's house style for EVERY Artifact page (proposals, council reviews,
-  plans, research, comparisons, dashboards, explainers, any HTML page published
-  with the Artifact tool). Visual first, little text that flows like a story,
-  and a high level of smooth GSAP motion ("delightful UX"). Load it together
-  with artifact-design before writing any artifact for Salif, even when the
-  request does not mention design, e.g. "fais une page", "make an artifact",
-  "show me", "council", "think about this for Roogo", "write up the plan". Not
-  for videos (hyperframes skills) or app UI code in the Roogo repos.
+  Salif's taste for EVERY Artifact page (proposals, council reviews, plans,
+  research, comparisons, dashboards, explainers, any HTML page published with
+  the Artifact tool). Visual first, little text that flows like a story, smooth
+  motion that explains ("delightful UX"), and a look invented for each subject
+  so no two pages feel the same. Load it together with artifact-design before
+  writing any artifact for Salif, even when the request does not mention design,
+  e.g. "fais une page", "make an artifact", "show me", "council", "think about
+  this for Roogo", "write up the plan". Not for videos (hyperframes skills) or
+  app UI code in the Roogo repos.
 ---
 
 # Saucy artifacts
 
-Salif is extremely visual. Every artifact must let him understand the point by **looking**, then confirm it by reading a few short lines. Motion is part of the experience, not decoration: it draws the eye and makes the page feel alive. He calls this **delightful UX**.
+Salif is extremely visual. Every artifact must let him understand the point by **looking**, then confirm it by reading a few short lines. Motion is part of the experience: it draws the eye, explains what changes, and makes the page feel alive. He calls this **delightful UX**.
 
-Stated by Salif on 2026-10-24, building on 2026-10-10 ("show me visually"), 2026-10-13 (smooth GSAP, mobile-first, check text wrapping) and 2026-10-21 (no AI-template boxes). The text density of the brand pairing page v2 (2026-10-23) was praised: short, digestible. What it lacked was visuals and motion.
+History: stated 2026-10-24, building on 2026-10-10 ("show me visually"), 2026-10-13 (smooth GSAP, mobile-first, check text wrapping) and 2026-10-21 (no AI-template boxes). **Revised 2026-12-12** after Salif's feedback: the first version made pages too rigid and too alike, and some animations (formula chips especially) were not smooth. « My goal is not to make every artifact look the same. » This file is now a set of **principles and quality bars, not a layout**. Creativity comes first.
 
-**How this skill relates to `artifact-design`:** the built-in `artifact-design` ships with Claude Code and cannot be edited, so this skill is its layer (Salif chose this on 2026-10-24). Load the built-in first for the technical contract (title, theme tokens, CDN allowlist, phone width, complete at rest). Where its taste guidance differs from this file (e.g. "keep flourishes limited", "one orchestrated moment", treating a plan as utilitarian), **this file wins for Salif**: every page gets visuals and a high level of motion, whatever the subject.
+**How this skill relates to `artifact-design`:** the built-in skill gives the technical contract (title, theme, CDN allowlist, phone width, complete at rest). This file adds Salif's taste on top. Where they differ on taste, this file wins.
 
-## The three rules
+## Digestible first: keep pages short (Salif, 2026-12-12)
 
-### 1. Every idea gets a visual
+« Being digestible is very crucial for me. » Pages had grown too long (the offer page ran to about 12 sections). Length is now a hard limit, not a taste call.
 
-Before writing a section, decide **what the reader sees**. A section made only of paragraphs is unfinished. Pick from the visual vocabulary below, and use the information's real shape:
+- **The first screen carries the whole answer**: the question, the recommendation in one line, and the decisions Salif must make. Someone who reads only that screen can decide.
+- **At most 5 sections after the first screen**, and the whole page reads in about 2 minutes on a phone (roughly 8 phone screens at most). If the subject needs more, make a second page or put the extra behind a tap.
+- **One idea per section, said once.** No section repeats what another shows (no recap of the offer in the council, no second list of decisions).
+- **Details on demand**: evidence, sources, sample copy, risks and full council voices go in tap-to-open parts (`<details>` or a toggle), closed by default. Closed parts still count against nothing; open ones must stay short.
+- **Cut before adding**: when a section is added, remove or fold another. Before publishing, cut every section that would not change Salif's decision.
 
-| Information | Visual |
+## What never changes
+
+1. **Visual first.** A reader gets the main point from the visuals alone. A section made only of paragraphs is unfinished.
+2. **Little text.** At most 2 to 3 short sentences per block, bullets of one line, plain words, the few key words in bold. No em dashes, no emoji. French for team-facing pages.
+3. **Motion that explains, done smoothly** (rules below). Every page has some; it is never jittery.
+4. **No AI-template look** (2026-10-21): no rounded cards with a coloured edge bar, no frosted panels, no ruled lines or dividers.
+5. **Mobile first**: right at 390px, nothing wraps badly, then let it breathe on desktop.
+6. **Honest content**: no invented app screens, data or quotes; label estimates as estimates.
+
+Everything else (palette, fonts, layout, structure, which visuals) is chosen fresh for each page.
+
+## Invent the page from its subject
+
+Before writing, answer in one line each:
+
+- **What is the one picture of this subject?** Not a generic chart: the thing itself. An offer for tradespeople could be a work receipt or a hardware-shop flyer; a pricing debate a market stall price board; a launch plan a road through Ouaga's neighbourhoods; a council review a palaver under a tree; a funnel a water tap filling jerrycans. Build the page around that **signature visual**, and let it come back or evolve as the story moves.
+- **What world does it live in?** Its brand (Roogo, Toumda/Touma, Kazedra, Floreo), its place, its era, its material (paper, fabric, phone, map, ledger). Take colours and type from there.
+- **What layout fits the story?** A single scrolling column is one option among many: a horizontal journey, a scrollytelling pinned scene where the visual stays and the text changes, a poster, a split screen, a board, a dashboard, a book of spreads, a single interactive object with controls. Pick the one the content wants.
+- **How is it different from the last artifacts?** If it would look like a sibling of the previous page (same palette, same fonts, same sequence of label, title, stats, bars), change at least the palette, the type and the layout pattern.
+
+### Ideas, not a menu
+
+These are starting points when nothing better comes from the subject. Combine them, bend them, or ignore them.
+
+| Information | Some ways to show it |
 |---|---|
-| A formula, a pairing, a mechanism | Equation of chips that assemble (A + B → result) |
-| A few key numbers | Big count-up numbers with a one-line caption |
-| Shares, proportions, audiences | Animated bars, a ring or a 100-dot grid that fills |
-| Comparison of options | Side-by-side columns or a 2×2 map where each option is a dot placed on two axes |
-| A sequence, a plan, a calendar | Horizontal timeline whose line draws itself, with dated stops |
-| Flow, cause and effect | SVG diagram with paths that draw in |
-| Opinions (LLM Council) | Four voices as avatar initials placed on a spectrum (for / against), each with a one-line take, then the Chairman |
-| Before and after | Two states, a slider or a toggle |
-| People and places | Real photos (Roogo listings, the team) before icons; inline SVG icons drawn by hand otherwise |
-| Verdicts | Coloured status words or pills (go / test / no), not paragraphs |
-| A quote | Large display type, the source in small text below |
+| A formula or mechanism | Terms that physically combine (weights on a scale, gears, ingredients into a pot), a live calculator with sliders, a before/after that recomputes |
+| A few key numbers | Huge numbers set as typography, objects to count (dots, people, bags of cement), a dial |
+| Shares, proportions | Bars to scale, a filling container, a 100-dot grid, a stacked strip |
+| Options compared | A map on two axes, a tournament, columns that rise, a toggle between scenarios |
+| Sequence, plan, calendar | A road or path that draws, a calendar that flips, a pinned scene whose state advances on scroll |
+| Opinions (LLM Council) | Voices placed on a spectrum, seats around a table, a debate thread, a vote tally; then the Chairman |
+| Before and after | A slider, a toggle, a split image |
+| People and places | Real photos first; drawn SVG maps and objects otherwise |
+| Verdicts | Coloured words, stamps, pills |
 
-Show proportions to scale (a 73% bar is 73% long). Label what matters directly on the visual instead of in a legend.
+Show proportions to scale and label the visual directly instead of using a legend.
 
-### 2. Little text, flowing like a story
+### Look
 
-- **Order the page as a story**: hook (the question in one line) → what we know (visual) → the idea (visual) → options (visual) → what could go wrong → recommendation → the decisions Salif must make. Each section hands off to the next.
-- **Text budget**: a section's prose is at most 2 to 3 short sentences. Bullets at most one line each. If it needs more, it needs a visual instead.
-- **Space**: generous vertical space between sections (64px or more). One idea per screen on a phone.
-- Plain words, short sentences, active voice. Bold the few words that carry the meaning.
-- Rules that hold everywhere: no em dashes mid-sentence, no emoji in the page, French for team-facing pages, English or French matching what Salif writes.
+- **Brand pages** use that brand's real palette and fonts (Roogo: Terracotta Ember `#C96A2E`, Sand Dune `#F4E8D7`, Desert Night `#2B241D`; Toumda/Touma: the « Terre au soleil » kit in the vault `04 Marketing/Brand Toumda/Identity kit.md`). Within a brand, vary composition, scale and imagery so pages do not repeat.
+- **Pages with no brand** get a palette and type pairing chosen for the subject. Vary the display face from page to page; do not default to the same one.
+- **Light by default** for Roogo-related pages (dark tokens only because the contract asks). Flat colour fields that reach the edges are welcome; so is one full-bleed moment.
+- Group with space, scale and colour fields, not boxes and lines.
 
-### 3. A high level of smooth motion
+## Motion that feels good
 
-Use **GSAP 3.12.5 + ScrollTrigger** from cdnjs (exact URLs in the template). Motion should be rich and smooth, never jittery.
+Motion quality matters more than motion quantity. A page with three beautiful moments beats a page where everything slides in the same way.
 
-- **Page load**: the hero builds in sequence (label, title split into words or lines, lede, then the hero visual), 0.6 to 1.2 s total, `power3.out` / `expo.out`.
-- **Scroll**: each section plays its own entrance as it arrives: staggered children, bars that grow, numbers that count up, SVG paths that draw (`strokeDashoffset`), equation chips that fly together, timeline line that extends.
-- **Ambient**: one subtle continuous motion is welcome (a slow float on the hero visual, a pulsing "go" dot). Not more than one or two.
-- **Micro-interactions**: hover lifts and highlights on anything interactive; tap to expand details instead of showing all the text.
-- Stagger 0.06 to 0.12 s; durations 0.5 to 0.9 s; nothing longer than 1.5 s.
+**Choreography**
+- **One tween per element.** Never animate a section's children with a generic reveal *and* animate the same elements (or their parents) again with a component tween: the two transforms fight and the result stutters. Give each element one owner. If a component has its own animation, exclude it from the generic reveal (e.g. mark it `data-anim` and skip it).
+- **Vary entrances by meaning.** A number counts, a bar grows, a path draws, a term joins an equation, a scene changes state. Text can simply fade and rise a little. Not every section needs an entrance; some can be still so the moving ones stand out.
+- **At least one moment that is the idea itself**, e.g. the formula actually computes, the map fills as the plan advances, the guarantee timeline is scrubbed by scroll.
 
-**Complete at rest, without breaking the contract.** All content is visible in the HTML by default. Animate with `gsap.from(...)` inside a ScrollTrigger using `immediateRender: false` and `start: "top bottom"` (or the template's `reveal()` helper), so an element sits in its final, readable state until the moment it enters, then plays from there. Never leave content at `opacity: 0` in CSS waiting for JS. Count-ups render the final number in the HTML and replay from 0 on enter. If GSAP fails to load, or `prefers-reduced-motion: reduce` is set, everything is simply shown.
+**Smoothness**
+- Animate only `transform` and `opacity` (and `clip-path`, `strokeDashoffset` for drawing). Never animate `left`, `top`, `width`, `height` or margins: they reflow the page and stutter on phones.
+- **No sideways fly-ins for items in a wrapping row** (chips, words, pills). When a row wraps on a phone, alternating `x` offsets look broken. Use a short rise (`y` 10 to 16px) with fade, or a clip-path reveal, with a small stagger.
+- **Overshoot (`back.out`) only for small objects** (a dot, a badge, a stamp), never for text or wide rows. Default easing `power3.out` or `expo.out`.
+- Durations 0.4 to 0.8 s, staggers 0.04 to 0.1 s, nothing over 1.5 s. Distances small: 12 to 24px.
+- Trigger when the element is well inside the view (`start: "top 85%"`), not the moment its top edge appears.
+- Scale animations start from 0.92 or more, never from 0 for text.
+- Prefer one timeline per component over many independent tweens, so the parts stay in sync.
+- Scroll-scrubbed scenes (`scrub: true`, `pin`) are allowed and often the most delightful; make sure the page still reads at rest and on reduced motion.
 
-## Look and feel
+**Complete at rest.** All content is visible in the HTML by default. Use `gsap.from(...)` with `immediateRender: false` inside a ScrollTrigger, or the helpers in `assets/motion.js`, so an element is readable until it enters, then plays. Count-ups render the final number in the HTML. If GSAP fails or `prefers-reduced-motion: reduce` is set, everything is simply shown.
 
-- **No AI-template boxes** (Salif, 2026-10-21): no rounded cards with a coloured edge bar, no frosted panels, no ruled lines or dividers. Group with space, a small uppercase label and type size. One soft colour band per page at most is fine for the key moment (the recommendation).
-- **Roogo pages** use the brand palette as tokens: Terracotta Ember `#C96A2E`, Sand Dune `#F4E8D7`, Desert Night `#2B241D`, light by default (the dark tokens exist only because the contract asks). Use Roogo's real logo or real listing photos when they help; never invent app screens.
-- **Mobile-first**: design at 390px first, then let it breathe on desktop. Check every heading and chip for awkward wrapping.
-- Type: one characterful display face (e.g. Bricolage Grotesque) and one readable body face (e.g. Source Sans 3), with a clear scale.
+**Libraries.** GSAP 3.12.5 + ScrollTrigger from cdnjs is the default. Other allowed libraries (e.g. a chart library from cdnjs) are fine when they do real work.
 
 ## Workflow
 
-1. Load `artifact-design` and this skill. Plan the story: list sections, and for each write *the visual* before *the words*.
-2. Start from `assets/template.html` (tokens, fonts, GSAP wiring, `reveal`, `countUp`, `drawPath`, `growBars` helpers). Copy it to the scratchpad, never edit the template in place.
-3. Write the page. Keep the text budget.
-4. One preview or screenshot (contract rule), fix once, publish.
-5. Add or update the row in the vault `00 Start Here/Artifact index.md` the same turn and push the vault (standing rules).
-6. Chat reply: the link, one or two lines on what to look at, and the decisions needed.
+1. Load `artifact-design` and this skill. Answer the four questions under « Invent the page from its subject ». Plan the story: for each section, the visual before the words. Default order: the first screen answers (question, recommendation, decisions), then at most 5 sections of support, each with its visual. Change it when the subject wants another, never longer.
+2. Write the page from scratch. `assets/motion.js` holds tested motion helpers to paste in if useful (word split, reveal with one owner per element, count-up, bars, path drawing). It is a toolbox, not a page skeleton: do not copy its look.
+3. **Watch the motion before publishing.** Open the page in the browser pane at 390px, slow the timeline (`gsap.globalTimeline.timeScale(0.25)` in the console), scroll through, and fix anything that jumps, doubles or wraps badly. If a local file cannot be previewed, publish and check the published page.
+4. Publish, add or update the row in the vault `00 Start Here/Artifact index.md` the same turn, push the vault (standing rules).
+5. Chat reply: the link, one or two lines on what to look at, and the decisions needed.
 
 ## Self-check before publishing
 
-- [ ] Could Salif get the main point from the visuals alone, without reading the paragraphs?
-- [ ] Does every section have a visual? Does any block of prose exceed 3 sentences?
-- [ ] Does the hero animate on load, and does every section have its own entrance?
-- [ ] Is everything readable with JS off and with reduced motion?
-- [ ] No boxes with edge bars, no frosted panels, no rules. No em dashes, no emoji.
-- [ ] Looks right at 390px wide, nothing wraps badly.
+- [ ] Does the first screen hold the question, the recommendation and the decisions? At most 5 sections after it, about 2 minutes on a phone, details behind a tap?
+- [ ] Could Salif get the main point from the visuals alone?
+- [ ] Is there a signature visual that belongs to this subject only?
+- [ ] Would this page be mistaken for the previous artifact? If yes, change palette, type or layout.
+- [ ] Does any element have two tweens? Does anything animate `left`, `width` or `top`? Does any wrapping row fly in sideways?
+- [ ] Watched at quarter speed at 390px: nothing jumps, overlaps or wraps badly.
+- [ ] Readable with JS off and with reduced motion.
+- [ ] No boxes with edge bars, frosted panels or rules. No em dashes, no emoji.

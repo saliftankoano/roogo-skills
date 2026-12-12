@@ -80,9 +80,9 @@ Upstream of the video formats:
 
 ## Design and product
 
-- [Saucy artifacts — human guide](skills/saucy-artifacts/README.md) — house
-  style for agent-made HTML pages: a visual for every idea, little text,
-  smooth GSAP motion.
+- [Saucy artifacts — human guide](skills/saucy-artifacts/README.md) — taste
+  for agent-made HTML pages: short, visual first, smooth motion, and a look
+  invented for each subject.
 - [Roogo mobile — human guide](skills/roogo-mobile/README.md) — selectors and
   quirks for automating the Roogo mobile app during development.
 
