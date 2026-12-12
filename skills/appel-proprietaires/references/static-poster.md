@@ -8,6 +8,10 @@ asks for a static image.
 1080x1350, a 4:5 ratio, sized for feed placement. This ratio belongs to the
 poster alone; the video is always 1080x1920.
 
+Render it with `python3 scripts/brand_cards.py poster` (see
+[brand_cards.py](../scripts/brand_cards.py)); every argument is text the
+requester approved.
+
 ## Layout, top to bottom
 
 On a solid terracotta field:

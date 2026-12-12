@@ -46,12 +46,14 @@
 
       /* Group 2: what, where, how much */
       .line { position: absolute; left: 0; right: 0; text-align: center; padding: 0 60px; opacity: 0; }
-      .headline { top: 560px; font-size: 38px; font-weight: 800; color: #f4e8d7; letter-spacing: 6px; }
+      .headline { top: 560px; font-size: 38px; font-weight: 800; color: #ffffff; letter-spacing: 6px; }
+      #root.has-photo .headline { color: #f5a36a; }
       .location { top: 615px; font-size: 64px; font-weight: 900; color: #ffffff; }
       .price { top: 760px; color: #ffffff; padding: 0 30px; }
       .price .amount { display: block; font-size: 150px; font-weight: 900; letter-spacing: 1px; line-height: 1; }
-      .price .currency { display: block; font-size: 48px; font-weight: 800; color: #f4e8d7; letter-spacing: 6px; margin-top: 14px; }
-      .note { top: 1010px; font-size: 36px; font-weight: 700; color: #f4e8d7; }
+      .price .currency { display: block; font-size: 48px; font-weight: 800; color: rgba(244,232,215,0.72); letter-spacing: 6px; margin-top: 14px; }
+      /* No divider between price and note (house rule): space and type size separate them. */
+      .note { top: 1050px; font-size: 36px; font-weight: 700; color: rgba(244,232,215,0.72); }
 
       /* Group 3: one action */
       .cta-pill {
@@ -61,13 +63,13 @@
       .cta-pill span { font-size: 46px; font-weight: 900; color: #cb7215; letter-spacing: 1px; white-space: nowrap; }
       .contact { top: 1300px; }
       #root.has-cta .contact { top: 1400px; }
-      .contact-label { font-size: 38px; font-weight: 800; color: #f4e8d7; }
+      .contact-label { font-size: 38px; font-weight: 800; color: rgba(244,232,215,0.72); }
       .phone-pill {
         display: inline-block; margin-top: 26px; background: #2b241d; border-radius: 100px;
         padding: 26px 60px; font-size: 80px; font-weight: 900; color: #ffffff; letter-spacing: 2px; line-height: 1;
       }
       #root.has-photo .phone-pill { background: #cb7215; }
-      .footer { top: 1760px; font-size: 34px; font-weight: 800; color: #f4e8d7; letter-spacing: 1px; }
+      .footer { top: 1760px; font-size: 34px; font-weight: 800; color: rgba(244,232,215,0.72); letter-spacing: 1px; }
       .sparkle { position: absolute; width: 10px; height: 10px; border-radius: 50%; background: #ffffff; opacity: 0; }
     </style>
   </head>

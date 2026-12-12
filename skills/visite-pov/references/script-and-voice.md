@@ -22,17 +22,28 @@ Write the way people speak. Avoid formal wording: "on s'occupe de tout", not
 
 ## Emotion comes from punctuation
 
-Cartesia has no emotion tags. These patterns gave Sandrine clear, lively
-delivery on the first take:
+Cartesia's emotion control is English-only, so French delivery is directed with
+punctuation: write the transcript as a performance (question marks, "...",
+full stops between list items, "!", commas around a stressed word). Use at most
+one `<break time="300-650ms"/>` per meaningful boundary, after the punctuation,
+never chained. Fit timing with punctuation before touching the speed control.
+These patterns gave Sandrine clear, lively delivery on the first take:
 
 - an exclamation on the opening line;
 - a setup, then a reveal: "Et pas n'importe où : dans le lotissement de mille neuf cent quatre-vingt-cinq.";
 - a question answered at once: "Et le grand marché Arb-Yaar ? À seulement cinq cents mètres !"
   (she dropped to a near-whisper on the reveal, which the founder liked).
 
+For a line that matters (hook, price, contact), render two or three punctuation
+variants and let Salif choose by ear; transcribe them to confirm no markup is
+spoken. Anything that depends on sound (a new pronunciation, a voice question)
+goes to Salif as a short test clip before the full build.
+
 ## Voice
 
-- Narrator: **Sandrine**, Cartesia voice `2435841c-fce7-4fd5-aed1-dc7008eb7d20`,
+- Narrator: **Sandrine** only, for every AI property video (house rule since
+  2026-09-28, confirmed 2026-12-06). Do not introduce or test other voices
+  without asking. Sandrine, Cartesia voice `2435841c-fce7-4fd5-aed1-dc7008eb7d20`,
   model `sonic-3.5`, language `fr`. Credentials as in the sibling packages'
   Cartesia reference: `CARTESIA_API_KEY`, or the macOS Keychain item
   `ai.cartesia.api-key`; never print or commit the key.
@@ -50,10 +61,15 @@ voice changes.
 | Roogo | Rohgo |
 | Burkina (Faso) | Bourkina (Faso) |
 | Ouaga, Ouagadougou | Waga |
+| Nagrin | Nagrain |
+| parcelle | par-celle (only if it is misread) |
+| roogobf.com | Rohgo bé èf point com |
 | Years | in full words: "mille neuf cent quatre-vingt-cinq" |
 | Phone numbers | French pairs: "soixante-sept, zéro zéro, soixante et un, seize" |
 
-Sandrine read "Tanghin" correctly as written. Test any new place name.
+Sandrine read "Tanghin" correctly as written. Test any new place name. The
+full, maintained list is the vault note `04 Marketing/Voice pronunciation
+quirks.md`; it wins over this table.
 
 ## Transcribe back before building
 

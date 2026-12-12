@@ -21,21 +21,30 @@ different package when a renter or buyer demand should make owners call
   `ai.cartesia.api-key`) for the narrator.
 - A large Whisper model for the transcription check, for example `mlx_whisper`
   with `whisper-large-v3-turbo`.
-- Your own copies of the Roogo logo and the Urbanist font (not shipped here),
-  and a music bed you have the rights to.
+- The Roogo logo and Urbanist font, not shipped here: `assets/images/logo_160.png`
+  and `assets/fonts/urbanist.ttf` in the Roogo app repo.
+- A music bed from the vault `Musique/` library (`Musique/Index.md`, usually
+  `Musique/Instrumentales/`).
+- Read access to the Roogo business vault: its notes on creative standards,
+  pronunciation, hashtags and the POV playbook are the house rules.
 
 ## How a build runs
 
 1. Read the facts from the live listing.
 2. Blur faces with `scripts/flouter_visages.py faces.json`.
-3. Write the script in simple spoken French, generate Sandrine's voiceover,
+3. Write the script in simple spoken French ("Rohgo" in the spoken text),
+   generate Sandrine's voiceover (the only voice for property videos),
    transcribe it back and check the numbers and names.
 4. Render the outro from `scripts/outro-hyperframes/` with the listing's values
    and one listing photo.
 5. Write `plan.json` (one shot per phrase, cut on the word timestamps) and run
    `python3 scripts/build_pov.py plan.json`.
 6. Check frames at the cuts and in the outro.
-7. Write the French caption.
+7. Write the French caption with 5 targeted hashtags per platform.
+8. Save finals in the vault `Videos/<Quartier - Type - Prix>/` folder and send
+   video and caption to Salif. Nothing is posted without his written OK.
+9. Record new learnings in the vault playbook
+   `04 Marketing/Playbooks/POV listing walkthroughs.md` (and its `_FR`).
 
 The plan format is documented at the top of `scripts/build_pov.py`.
 
@@ -49,12 +58,21 @@ using these 8 photos. Also make a diaspora variant.
 ## Deliverables
 
 - One MP4 per variant, 1080x1920, about 35 to 45 seconds, named like a French title.
-- One French caption per variant with hashtags.
+- One French caption per variant with exactly 5 hashtags (TikTok:
+  #burkinatiktok #ouagadougou #fyp + 2; Instagram and Facebook: #Roogo
+  #Ouagadougou #ImmobilierBurkina + 2).
 
 ## Cost
 
 Near zero: Cartesia narration is billed to your own account, everything else
 runs locally. The agent states the estimate before generating.
+
+## Fixed rules
+
+- Watermark top-right on every photo shot; no burned-in captions on home tours.
+- No AI presenter or actor. One outro action: call or WhatsApp
+  +226 67 00 61 16, number below any button, no download button.
+- No dividers or boxed cards in the outro; space and type size separate groups.
 
 ## Limits
 
