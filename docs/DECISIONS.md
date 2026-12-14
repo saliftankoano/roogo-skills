@@ -4,6 +4,16 @@ Why we made non-obvious choices. See [SYSTEM.md](SYSTEM.md) for mechanisms,
 [DOMAIN.md](DOMAIN.md) for terminology, [CHANGELOG.md](CHANGELOG.md) for shipped
 changes, and [ROADMAP.md](ROADMAP.md) for unfinished commitments.
 
+### Text files are stored with LF line endings — 2026-12-13
+
+**Decision:** A root `.gitattributes` (`* text=auto eol=lf`) makes git store text files with LF endings, and `skills/pubs-meta/assets/fonts/OFL.txt` was converted from CRLF to LF. Its wording is unchanged; only line endings and the trailing spaces at the end of some lines were removed.
+
+**Why:** The Urbanist font licence arrived with Windows CRLF endings in PR #19. CI's `git diff --check` reads each carriage return as trailing whitespace, so "Validate skills" failed on the PR and on its merge to `main` (2026-12-12). Later pushes passed only because they did not touch that file; any future edit to it would fail again.
+
+**Ruled out / alternatives:** Loosening the whitespace check (`--ignore-cr-at-eol` or excluding `assets/`): it would also hide real trailing spaces. Converting the one file without `.gitattributes`: the next CRLF file copied in would fail the same way.
+
+**Status:** Proposed in the `fix/ofl-line-endings` pull request.
+
 ### Every Roogo-made Claude skill moves into roogo-skills — 2026-12-12
 
 **Decision:** Publish `video-study`, `social-carousels`, `chansons-roogo`, `pubs-meta`, `saucy-artifacts` and `roogo-mobile` here, so Claude and Codex both install them from one place. Each gets a human guide and `agents/openai.yaml`; absolute vault paths, ad account IDs, private artifact links and personal account names are replaced by pointers to the private vault. The retention skills (PR #14) and `fal-roogo` (PR #18) stay in their own PRs. `cardboard` was removed instead of migrated.
