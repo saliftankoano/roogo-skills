@@ -4,6 +4,22 @@ Why we made non-obvious choices. See [SYSTEM.md](SYSTEM.md) for mechanisms,
 [DOMAIN.md](DOMAIN.md) for terminology, [CHANGELOG.md](CHANGELOG.md) for shipped
 changes, and [ROADMAP.md](ROADMAP.md) for unfinished commitments.
 
+### Review the visual storyboard before video generation — 2026-12-28
+
+**Decision** · Show the user a timed, numbered visual board and wait for
+approval of that version before generating video. Board and budget can be
+approved in one reply. A change to the shoot needs updated panels for review.
+
+**Why** · The user wants to check staging and reactions before committing
+to a take. An approved script leaves camera placement and action open.
+A contact sheet becomes available only after generation.
+
+**Alternatives considered** · Relying on a budget approval would let a
+visual change slip through. The public example uses original vector artwork
+so the private continuity study stays outside the repository.
+
+**Status** · Settled. See [storyboard review](../skills/hyperreal-ads/references/storyboard.md).
+
 ### Choose each ad from the viewer’s situation — 2026-12-28
 
 **Decision** · [Hyperreal Ads](../skills/hyperreal-ads/SKILL.md) shares one

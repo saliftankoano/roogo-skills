@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="801" height="1180" viewBox="0 0 801 1180" role="img" aria-labelledby="title desc">
+  <title id="title">She heard everything. An illustrated storyboard for a 24-second vertical ad.</title>
+  <desc id="desc">Two friends whisper behind the host. A close-up reveals a gold fleck. The host turns. The friends freeze. The host smiles. A contact on a phone answers the final request.</desc>
+  <defs>
+    <style>
+      text {font-family:Arial,sans-serif;fill:#232338}
+      .tag {font-size:13px;letter-spacing:2px;font-weight:bold;fill:#9b4830}
+      .timing {font-size:14px;font-weight:bold;fill:#fff9eb}
+      .beat {font-size:19px;font-weight:bold}
+      .note {font-size:15px;fill:#494659}
+      .ink {fill:none;stroke:#261b28;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+    <clipPath id="frame"><rect width="225" height="400" rx="10"/></clipPath>
+    <linearGradient id="steel" x2="1" y2=".25">
+      <stop stop-color="#948982"/><stop offset=".22" stop-color="#c9bfb2"/>
+      <stop offset=".67" stop-color="#a99d95"/><stop offset="1" stop-color="#e2d8cb"/>
+    </linearGradient>
+    <g id="lift">
+      <path fill="url(#steel)" d="M0 0h225v400H0z"/>
+      <path stroke="#665960" stroke-width="2" d="M44 0v400M186 0v400"/>
+      <path stroke="#fff7db" stroke-width="9" d="M0 56h225" opacity=".7"/>
+      <path stroke="#645853" stroke-width="7" d="M0 295h225"/>
+      <path stroke="#f9edcd" stroke-width="3" d="M0 292h225"/>
+    </g>
+    <g id="eyes">
+      <ellipse cx="-16" cy="0" rx="10" ry="6" fill="#fff8ee"/>
+      <ellipse cx="16" cy="0" rx="10" ry="6" fill="#fff8ee"/>
+      <path class="ink" d="M-27 0q10-11 21-1M6-1q11-10 21 1M-2 3l-3 11 6 1"/>
+    </g>
+    <g id="gaze" fill="#261b28">
+      <circle cx="-16" r="5.2"/><circle cx="16" r="5.2"/>
+      <circle cx="-14" cy="-1" r="1.4" fill="white"/><circle cx="18" cy="-1" r="1.4" fill="white"/>
+    </g>
+    <g id="braids">
+      <path fill="#2e2028" d="M-56 107L-48-3Q-47-61 0-61Q47-59 49-6L62 107Z"/>
+      <path fill="#ad6440" d="M-84 320l5-217q0-31 62-43h34q62 12 62 43l5 217z"/>
+      <path fill="#342433" d="M-24 68h48L5 203z"/>
+      <path fill="#d68a57" d="M-21 53l-37 43 25 6-16 15L7 208zM23 53L58 96l-21 6 15 15L8 208z"/>
+      <path fill="#955137" d="M-15 24h30v47q-14 17-30 0z"/>
+      <path fill="#be714c" d="M-37-14q40-5 43-35 8 23 31 29v27q-3 33-34 40-34-3-40-38z"/>
+      <path fill="none" stroke="#472e2b" stroke-width="6" stroke-linecap="round" stroke-dasharray="6 3" d="M4-55Q-43-46-42 1t-14 135M-6-51Q-30-34-34 6t-5 128M13-52Q45-31 44 15t8 116"/>
+      <path fill="#ffda61" d="M-34-33l11-5 3 11-11 4z"/>
+    </g>
+    <g id="bob">
+      <path fill="#2b3957" d="M-89 320l8-216q3-33 63-44h35q60 8 63 49l7 211z"/>
+      <path fill="#24212e" d="M-44 52L-46-9Q-45-60 0-60T46-9l-2 61Z"/>
+      <path fill="#d99673" d="M-14 19h28v53l-15 12-13-12z"/>
+      <path fill="#edb08d" d="M-35-16L4-39l31 23v20Q31 42 0 44q-32-5-35-40z"/>
+      <path fill="#4b5870" d="M-74 74l24-22 50 36 46-36 29 21-72 46z"/>
+      <path stroke="#939baf" stroke-width="3" d="M3 114v206"/>
+      <use xlink:href="#eyes"/><use xlink:href="#gaze" x="-4"/>
+      <path class="ink" d="M-27-13q9-6 17-2M8-12q7-7 18-5"/>
+    </g>
+    <g id="host">
+      <path fill="#271e29" d="M-36-49q-24-5-12-24-13-20 9-27 7-19 26-14 15-13 26-2 21-6 27 10 22 4 15 23 14 19-6 27l-21 16z"/>
+      <ellipse cy="-14" rx="48" ry="53" fill="#34232d"/>
+      <path fill="#f7e9ce" d="M-96 235l7-119q0-35 73-51h34q69 15 74 46l10 124z"/>
+      <path fill="#6a392f" d="M-18 15h36v55q-19 27-36 0z"/>
+      <path fill="#90513a" d="M-40-12q15-4 30-31Q4-27 37-26L38 5Q35 39 1 47q-34-6-41-40z"/>
+      <path fill="none" stroke="#dbcaab" stroke-width="6" d="M-41 71q37 41 82 0M-69 150l-4 85M66 150l3 85"/>
+      <g stroke="#ffd069" stroke-width="3" fill="none"><ellipse cx="-40" cy="25" rx="8" ry="13"/><ellipse cx="38" cy="25" rx="7" ry="12"/></g>
+    </g>
+    <g id="clock"><rect x="10" y="10" width="95" height="29" rx="6" fill="#262338"/></g>
+  </defs>
+  <rect width="801" height="1180" fill="#faf5e9"/>
+  <text class="tag" x="39" y="36">STORYBOARD    /    01</text>
+  <text class="tag" x="762" y="36" text-anchor="end">24 SEC    ·    VERTICAL</text>
+  <text x="38" y="86" font-size="43" font-weight="bold" letter-spacing="-1.6">She heard everything.</text>
+  <text class="note" x="39" y="114">One overheard conversation. Three people. A reason to ask for the number.</text>
+
+  <g transform="translate(39 139)">
+    <g clip-path="url(#frame)">
+      <use xlink:href="#lift"/>
+      <g transform="translate(62 148) scale(.82)">
+        <use xlink:href="#braids"/><use xlink:href="#eyes"/><use xlink:href="#gaze" x="4"/>
+        <path class="ink" d="M-26-11l16-5M11-15l15 3M-9 29q8-6 19-1"/>
+      </g>
+      <g transform="translate(152 145) rotate(-14) scale(.83)">
+        <use xlink:href="#bob"/><ellipse cy="25" rx="6" ry="4" fill="#772f3c"/>
+      </g>
+      <path d="M110 159l-10-6m10 13-13 1m16 6-9 7" stroke="#fff1b0" stroke-width="3" stroke-linecap="round"/>
+      <path fill="#2a2029" d="M225 5q-25 30-9 59-43 31-7 132h20z"/>
+      <path fill="#f6e5c7" d="M225 188q-22 54-101 73-54 16-64 139h165z"/>
+      <use xlink:href="#clock"/><text class="timing" x="22" y="30">01 · 0–2 s</text>
+    </g>
+    <text class="beat" y="428">Whisper</text>
+    <text class="note" y="451">Keep her shoulder in frame.</text>
+  </g>
+  <g transform="translate(288 139)">
+    <g clip-path="url(#frame)">
+      <use xlink:href="#lift"/>
+      <g transform="translate(106 175) rotate(5) scale(2.1)">
+        <use xlink:href="#braids"/><use xlink:href="#eyes"/><use xlink:href="#gaze" x="4"/>
+        <path class="ink" d="M-28-12q6-6 17-5M10-14q7-5 16-1"/>
+        <path fill="#5e2835" d="M-11 27q13-11 24 0-10 14-24 0"/>
+        <path fill="#fff3dc" d="M-8 25q10-7 19 1l-16 2z"/>
+      </g>
+      <use xlink:href="#clock"/><text class="timing" x="22" y="30">02 · 2–6 s</text>
+    </g>
+    <text class="beat" y="428">Confession</text>
+    <text class="note" y="451">A fleck of gold gives her away.</text>
+  </g>
+  <g transform="translate(537 139)">
+    <g clip-path="url(#frame)">
+      <use xlink:href="#lift"/>
+      <g transform="translate(114 176) rotate(-7) scale(1.32)">
+        <use xlink:href="#host"/><use xlink:href="#eyes"/><use xlink:href="#gaze" x="-4"/>
+        <path class="ink" d="M-28-17q9-9 18-3M9-11l19-1M-11 26q9 4 21 0"/>
+      </g>
+      <path fill="#ebd6b6" d="M0 400V301Q58 256 136 330l46 70z"/>
+      <path d="M70 263Q10 250 22 186l-9 13m9-13 7 17" fill="none" stroke="#fff6db" stroke-width="4" stroke-linecap="round"/>
+      <use xlink:href="#clock"/><text class="timing" x="22" y="30">03 · 6–9 s</text>
+    </g>
+    <text class="beat" y="428">The turn</text>
+    <text class="note" y="451">Let the look land first.</text>
+  </g>
+  <g transform="translate(39 627)">
+    <g clip-path="url(#frame)">
+      <use xlink:href="#lift"/>
+      <g transform="translate(183 162) scale(1.03)">
+        <use xlink:href="#bob"/><path class="ink" d="M-10 25q9 7 20-2"/>
+      </g>
+      <g transform="translate(71 162) scale(1.3)">
+        <use xlink:href="#braids"/><use xlink:href="#eyes"/><use xlink:href="#gaze"/>
+        <path class="ink" d="M-28-17q10-9 18-4M10-21q7-6 18 2"/>
+        <ellipse cy="29" rx="8" ry="7" fill="#562431"/>
+      </g>
+      <use xlink:href="#clock"/><text class="timing" x="20" y="30">04 · 9–12 s</text>
+    </g>
+    <text class="beat" y="428">Caught</text>
+    <text class="note" y="451">Hold the awkward silence.</text>
+  </g>
+  <g transform="translate(288 627)">
+    <g clip-path="url(#frame)">
+      <use xlink:href="#lift"/>
+      <g transform="translate(119 162) rotate(5) scale(1.28)">
+        <use xlink:href="#host"/><use xlink:href="#eyes"/><use xlink:href="#gaze" x="-3"/>
+        <path class="ink" d="M-28-14q9-5 18-1M9-14q8-6 18 0"/>
+        <path fill="#562130" d="M-17 22q15 9 33-1-16 30-33 1"/>
+        <path fill="#fff3dc" d="M-14 24q14 6 27 0-9 12-27 0"/>
+      </g>
+      <path fill="#be9c76" d="M36 290h80l-9 100H48z"/>
+      <path fill="#fff9eb" d="M31 298l5-16h80l5 16z"/>
+      <path fill="#90513a" d="M30 398l-5-39q-2-21 13-27l40-7q12 2 6 12 15 1 6 14 11 7-2 15 6 15-26 22l2 13z"/>
+      <use xlink:href="#clock"/><text class="timing" x="17" y="30">05 · 12–16 s</text>
+    </g>
+    <text class="beat" y="428">Already handled</text>
+    <text class="note" y="451">Smile. Name the service.</text>
+  </g>
+  <g transform="translate(537 627)">
+    <g clip-path="url(#frame)">
+      <use xlink:href="#lift"/>
+      <path fill="#b36a45" d="M68 400L21 279Q1 172 29 182l41 33 107-38q35-42 34 4l-9 111-43 108z"/>
+      <g transform="rotate(-3 112 198)">
+        <rect x="33" y="54" width="159" height="305" rx="26" fill="#211f30"/>
+        <rect x="40" y="61" width="145" height="291" rx="20" fill="#ffefd1"/>
+        <rect x="87" y="67" width="51" height="10" rx="5" fill="#211f30"/>
+        <path fill="#d87c46" d="M111 101q5 38 40 42-36 2-40 42-5-40-39-42 35-4 39-42M148 94q1 15 15 16-14 2-15 17-1-15-15-17 14-1 15-16"/>
+        <text text-anchor="middle" x="112" y="216" font-size="19" font-weight="bold">Deep clean</text>
+        <rect x="53" y="237" width="119" height="43" rx="21" fill="#29253b"/>
+        <text text-anchor="middle" class="timing" x="112" y="264">Get a quote</text>
+        <rect x="82" y="336" width="60" height="4" rx="2" fill="#211f30"/>
+      </g>
+      <use xlink:href="#clock"/><text class="timing" x="17" y="30">06 · 20–24 s</text>
+    </g>
+    <text class="beat" y="428">Share the contact</text>
+    <text class="note" y="451">Hold long enough to read.</text>
+  </g>
+  <path stroke="#c7b8a4" d="M39 1102H762"/>
+  <text x="39" y="1132" class="tag">16–20 SEC</text>
+  <text class="note" x="155" y="1132">Return to framing 04 for the request, then cut to the phone in 06.</text>
+  <text class="note" x="39" y="1158">Sound throughout    /    Quiet motor, one voice at a time, a soft chime on the cut.</text>
+</svg>

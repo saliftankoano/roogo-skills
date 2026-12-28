@@ -5,8 +5,19 @@ can compare ideas, write a shootable script, direct a performance, finish
 an edit or repair an existing spot.
 
 ```text
-Audience need → competing ideas → one credible moment → proof → next action
+Audience → ideas → visual storyboard → your approval → generation → edit
 ```
+
+## Review the storyboard
+
+![Six illustrated vertical shots from a conversation, with timings and acting notes.](assets/storyboard.svg)
+
+Before generating video, the agent shows you a numbered board with the
+timing, dialogue, action, ending and estimated cost. Ask for a change by
+panel number or approve the board and budget together. The agent waits for
+your approval before generating even a test clip. See [the review process](references/storyboard.md).
+This example uses six panels. A one-shot product demo might need only three
+drawings to show the action.
 
 ## Start in Codex or Claude Code
 
@@ -40,7 +51,7 @@ It can work from an existing shoot. Generation needs authorized provider
 access and an agreed cost. For Roogo on fal.ai, install the separate
 `fal-roogo` helper. The package includes no media, credentials or licensed voices.
 
-A full production delivers the master and editable project, caption files
+A full production delivers the approved storyboard, master and editable project, caption files
 where applicable, posting copy, technical checks and cost summary.
 The optional [edit template](assets/StoryAd.tsx) uses React, Remotion 4 and
 @remotion/media. The optional [review tool](scripts/review.py) needs Python

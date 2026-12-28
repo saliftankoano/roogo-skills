@@ -2,7 +2,8 @@
 
 ## Cut to behavior
 
-Keep the original take. Cut a working copy on the instant a person notices,
+Keep the original take and approved storyboard. Compare the first frame,
+turn and payoff against the plan. Cut a working copy on the instant a person notices,
 decides or reacts. Review the performance without overlays first. Preserve
 a useful hesitation or ambient sound bridge. If the shot breaks, go to the
 listener or the evidence before the glitch. Never smooth over a bad interaction
@@ -83,6 +84,6 @@ top to bottom. Use a new output path each run.
   Check the actual product, approved artwork, contact digits and claim scope.
   Inspect first, middle and last frames of any composite for drift.
 - Report actual source and export specs separately. Default delivery is
-  vertical H.264 with 48 kHz AAC. Include the edit, verified assets, script,
+  vertical H.264 with 48 kHz AAC. Include the edit, approved board, verified assets, script,
   settings, timings, social draft and reproduction steps. Keep the archive
   free of secrets, provider logs, dependency folders and private review files.

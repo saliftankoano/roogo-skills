@@ -25,7 +25,8 @@ Each skill belongs in `skills/<skill-name>/` and must contain a `SKILL.md`. A sk
 
 - [Hyperreal Ads](skills/hyperreal-ads/README.md) helps Codex and Claude Code
   choose a premise, direct a believable short ad, edit it and check the result.
-  It supports dialogue, silent storytelling and real product demonstrations.
+  Review the [illustrated storyboard](skills/hyperreal-ads/references/storyboard.md)
+  and approve the plan before video generation.
 - [Voxplainer — human guide](skills/voxplainer/README.md) — research-led editorial explainers in vertical, long-form, and
   horizontal product formats, with audience/message planning, campaign organization,
   narration, Remotion production, asset provenance,

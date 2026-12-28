@@ -1,4 +1,4 @@
 interface:
   display_name: "Hyperreal Ads"
-  short_description: "Choose and direct believable, story-led social ads"
-  default_prompt: "Use $hyperreal-ads to compare three creative angles for a Roogo ad, pick the strongest, and write a shootable French scene."
+  short_description: "Plan believable ads and review the storyboard before shooting"
+  default_prompt: "Use $hyperreal-ads to compare three concepts and show me a timed visual storyboard of the best one for approval before generating video."

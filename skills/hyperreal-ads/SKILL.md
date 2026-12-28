@@ -3,7 +3,7 @@ name: hyperreal-ads
 description: >-
   Develop concepts, direct, edit and review hyperrealistic short ads for Roogo or another
   brand. Use for "make an ad like the elevator video", hyper realistic ads, UGC, natural
-  performances, visual storytelling, story-led Reels, "pub hyperréaliste", "scène
+  performances, ad storyboards, story-led Reels, "pub hyperréaliste", "scène
   de vie" or repairing a staged-looking ad. Chooses the creative approach from
   the audience and offer. Use a listing tour workflow for a walkthrough of a specific property.
 ---
@@ -33,8 +33,23 @@ length, delayed reveal and phone ending are all optional.
    premise silently and the dialogue aloud. Drop any line spoken only to
    educate an audience. Introduce the product when the viewer needs it.
 4. For a concept or prompt request, deliver just that scope. For production,
-   move from the chosen idea to the shot plan, source assets, cost and render.
+   move from the chosen idea to a visual storyboard and cost estimate.
    A request to revise contact details or captions goes straight to the edit.
+
+## Show the storyboard and wait
+
+Before **any video generation**, including previews and replacement shots,
+follow [storyboard review](references/storyboard.md). Show a numbered,
+timed **image** of the planned action, exact dialogue or sound, offer,
+generation plan and cost. Provide a full-size link. A text outline alone
+is insufficient. Use an original sketch if paid stills are unauthorized.
+
+**Stop here until the user explicitly approves the board they saw.**
+Request board and spend approval together where needed. Prior budget
+approval alone cannot approve the visuals. For revisions, show the updated
+panels in context and wait for approval of the new version. Preserve valid
+approvals for unchanged work. Editing existing footage without generation
+can proceed directly.
 
 ## Make the scene credible
 
@@ -58,8 +73,8 @@ length, delayed reveal and phone ending are all optional.
 
 Follow [the edit and review workflow](references/finish.md). Use the optional
 [Remotion template](assets/StoryAd.tsx) for a vertical scene plus an editable
-ending and [review tool](scripts/review.py) for local checks. Adapt the edit to
-the chosen story. Review at full speed with sound, muted on a phone-sized frame,
+ending and [review tool](scripts/review.py) for local checks. Compare the result
+with the approved board. Review at full speed with sound, muted on a phone-sized frame,
 and frame by frame around interactions. Fix broken physics, implausible
 performances and unsupported claims before polishing. Recut usable footage first.
 

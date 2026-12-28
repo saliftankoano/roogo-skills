@@ -17,3 +17,6 @@ outputs/
 renders/
 captures/
 *.log
+
+# Private storyboard studies stay in local skill installs.
+/skills/hyperreal-ads/examples-local/
