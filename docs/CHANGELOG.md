@@ -5,6 +5,12 @@ the application's release history. See [DECISIONS.md](DECISIONS.md) for why,
 [SYSTEM.md](SYSTEM.md) for how, [DOMAIN.md](DOMAIN.md) for terms, and
 [ROADMAP.md](ROADMAP.md) for unfinished work.
 
+## 2026-12-12
+
+- Published six skills that had lived only in Claude: `video-study`, `social-carousels`, `chansons-roogo`, `pubs-meta`, `saucy-artifacts` and `roogo-mobile`, each with a human guide and agent metadata, private IDs, links and paths replaced by vault pointers — verified merged in [PR #19](https://github.com/saliftankoano/roogo-skills/pull/19).
+- Published the six retention principles (`the-itch`, `lazy-thumb`, `paved-path`, `slot-machine`, `bottomless-pit`, `piggy-bank`) and `retention-audit` — verified merged in [PR #14](https://github.com/saliftankoano/roogo-skills/pull/14).
+- Published `fal-roogo`, the house rules for fal.ai generation with the bundled `fal.py` helper (estimate first, no key handling) — verified merged in [PR #18](https://github.com/saliftankoano/roogo-skills/pull/18).
+
 ## 2026-11-26
 
 - Published `shorts-educatifs`, the Rasmané educational shorts skill: sourced facts, a voice-first script the owner approves, paper-cut images, voices, edit, loudness check and social captions, reading the series rules from the Roogo vault, with a human guide and improvement candidates at the end of every run — verified merged in [PR #16](https://github.com/saliftankoano/roogo-skills/pull/16).
