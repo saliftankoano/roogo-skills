@@ -23,6 +23,9 @@ Each skill belongs in `skills/<skill-name>/` and must contain a `SKILL.md`. A sk
 
 ## Skills
 
+- [Hyperreal Ads](skills/hyperreal-ads/README.md) helps Codex and Claude Code
+  choose a premise, direct a believable short ad, edit it and check the result.
+  It supports dialogue, silent storytelling and real product demonstrations.
 - [Voxplainer — human guide](skills/voxplainer/README.md) — research-led editorial explainers in vertical, long-form, and
   horizontal product formats, with audience/message planning, campaign organization,
   narration, Remotion production, asset provenance,
@@ -55,7 +58,8 @@ modes, example prompts, and review checkpoints; its `SKILL.md` is the agent-faci
 operating contract.
 
 The Roogo video formats are deliberately separate packages with explicit
-boundaries, because choosing the wrong one wastes paid generation. One renter or
+boundaries, because choosing the wrong one wastes paid generation. Choose
+`hyperreal-ads` for a story built around a customer situation. One renter or
 buyer demand calling owners in is `appel-proprietaires`; a feature or benefit with no
 photography to build from is `video-avantage`; an existing celebration graphic to
 animate is `milestone`; a live listing with only photos is `visite-pov`; a sales pitch that persuades on the website and social is `vsl`; a training video for Roogo staff is `formation-equipe`.

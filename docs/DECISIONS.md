@@ -4,6 +4,22 @@ Why we made non-obvious choices. See [SYSTEM.md](SYSTEM.md) for mechanisms,
 [DOMAIN.md](DOMAIN.md) for terminology, [CHANGELOG.md](CHANGELOG.md) for shipped
 changes, and [ROADMAP.md](ROADMAP.md) for unfinished commitments.
 
+### Choose each ad from the viewer’s situation — 2026-12-28
+
+**Decision** · [Hyperreal Ads](../skills/hyperreal-ads/SKILL.md) shares one
+workflow across Codex and Claude Code. The agent compares distinct premises
+against the audience, available proof and shoot constraints.
+
+**Why** · The reference film worked because the characters had a reason
+to talk and the ending answered their question. Other offers can call for
+a silent observation or a direct product test.
+
+**Alternatives considered** · A fixed elevator script would repeat the
+setting and joke. A generic video prompt would lose the timing, physical
+continuity and performance checks.
+
+**Status** · Settled. See [behavioral cases](../tests/fixtures/hyperreal-ads-review.md).
+
 ### Every Roogo-made Claude skill moves into roogo-skills — 2026-12-12
 
 **Decision:** Publish `video-study`, `social-carousels`, `chansons-roogo`, `pubs-meta`, `saucy-artifacts` and `roogo-mobile` here, so Claude and Codex both install them from one place. Each gets a human guide and `agents/openai.yaml`; absolute vault paths, ad account IDs, private artifact links and personal account names are replaced by pointers to the private vault. The retention skills (PR #14) and `fal-roogo` (PR #18) stay in their own PRs. `cardboard` was removed instead of migrated.
