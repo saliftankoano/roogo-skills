@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hyperreal Ads"
+  short_description: "Plan believable ads and review the storyboard before shooting"
+  default_prompt: "Use $hyperreal-ads to compare three concepts and show me a timed visual storyboard of the best one for approval before generating video."
